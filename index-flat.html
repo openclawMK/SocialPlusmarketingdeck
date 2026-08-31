@@ -1,0 +1,1483 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#14101F"/><circle cx="50" cy="50" r="26" fill="#6D28D9"/><path d="M50 38v24M38 50h24" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg></template>
+  <meta name="ext-resource-dependency" content="pasted-1787987387299-0.png" data-resource-id="img-about-app-mockup" />
+  <meta name="ext-resource-dependency" content="pasted-1787988906708-0.png" data-resource-id="img-news-1" />
+  <meta name="ext-resource-dependency" content="how-step1.png" data-resource-id="img-how-step-1" />
+  <meta name="ext-resource-dependency" content="how-step2.png" data-resource-id="img-how-step-2" />
+  <meta name="ext-resource-dependency" content="how-step3.png" data-resource-id="img-how-step-3" />
+  <meta name="ext-resource-dependency" content="how-step4.png" data-resource-id="img-how-step-4" />
+  <meta name="ext-resource-dependency" content="how-step5.png" data-resource-id="img-how-step-5" />
+  <meta name="ext-resource-dependency" content="final-rudy.png" data-resource-id="img-leader-rudy" />
+  <meta name="ext-resource-dependency" content="final-nazwa.png" data-resource-id="img-leader-nazwa" />
+  <meta name="ext-resource-dependency" content="final-ummah-mozza.png" data-resource-id="img-area-1" />
+  <meta name="ext-resource-dependency" content="final-juariyanti.png" data-resource-id="img-area-2" />
+  <meta name="ext-resource-dependency" content="final-karmila.png" data-resource-id="img-area-3" />
+  <meta name="ext-resource-dependency" content="final-waty-azarine.png" data-resource-id="img-area-4" />
+  <meta name="ext-resource-dependency" content="final-tuty.png" data-resource-id="img-area-5" />
+  <meta name="ext-resource-dependency" content="final-sofi.png" data-resource-id="img-area-6" />
+  <meta name="ext-resource-dependency" content="final-erni-cawai.png" data-resource-id="img-area-7" />
+  <meta name="ext-resource-dependency" content="final-yeni.png" data-resource-id="img-area-8" />
+  <meta name="ext-resource-dependency" content="final-stevy.png" data-resource-id="img-area-9" />
+  <meta name="ext-resource-dependency" content="final-alied.png" data-resource-id="img-area-10" />
+  <meta name="ext-resource-dependency" content="final-hendrich.png" data-resource-id="img-area-11" />
+  <meta name="ext-resource-dependency" content="final-mican.png" data-resource-id="img-area-12" />
+  <meta name="ext-resource-dependency" content="final-suci.png" data-resource-id="img-area-13" />
+  <meta name="ext-resource-dependency" content="final-reza.png" data-resource-id="img-area-14" />
+  <meta name="ext-resource-dependency" content="final-ratu-lebah.png" data-resource-id="img-area-15" />
+  <meta name="ext-resource-dependency" content="final-veronica.png" data-resource-id="img-area-16" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    html, body { margin: 0; height: 100%; font-family: 'Plus Jakarta Sans', sans-serif; -webkit-font-smoothing: antialiased; }
+    a { color: #8B5CF6; text-decoration: none; }
+    a:hover { color: #6D28D9; }
+    #om-track { scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+    #om-track::-webkit-scrollbar { display: none; }
+    #om-nav-links::-webkit-scrollbar { display: none; }
+    #om-nav-links { scrollbar-width: none; }
+    @keyframes techShimmer { 0% { background-position: -200% 0; } 100% { background-position: 200% 0; } }
+    @keyframes techGlow { 0%, 100% { box-shadow: 0 0 0px 0px rgba(139,92,246,0.5); } 50% { box-shadow: 0 0 22px 4px rgba(139,92,246,0.45); } }
+    @keyframes techScan { 0% { top: -20%; opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { top: 110%; opacity: 0; } }
+    @keyframes techDot { 0%, 100% { opacity: 0.35; transform: scale(0.85); } 50% { opacity: 1; transform: scale(1.15); } }
+    .tech-pill { position: relative; overflow: hidden; background-image: linear-gradient(135deg,#8B5CF6,#6D5CF6), linear-gradient(100deg, transparent 30%, rgba(255,255,255,0.55) 50%, transparent 70%); background-blend-mode: normal; background-size: 100% 100%, 220% 100%; animation: techShimmer 3.2s linear infinite, techGlow 2.6s ease-in-out infinite; }
+    .tech-card { position: relative; overflow: hidden; }
+    .tech-scan { position: absolute; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, transparent, rgba(139,92,246,0.9), transparent); animation: techScan 3s ease-in-out infinite; }
+    .tech-dot { animation: techDot 1.6s ease-in-out infinite; }
+    @keyframes trafficBar { 0%, 100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
+    @keyframes trafficDotMove { 0% { offset-distance: 0%; opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; } 100% { offset-distance: 100%; opacity: 0; } }
+    .traffic-bar { transform-origin: bottom; animation: trafficBar 1.4s ease-in-out infinite; }
+    .traffic-path-dot { offset-path: path('M2,38 C 20,38 20,10 40,10 S 60,30 80,18 S 100,2 118,2'); animation: trafficDotMove 2.2s linear infinite; }
+    @keyframes boostPing { 0% { transform: scale(1); opacity: 0.55; } 100% { transform: scale(1.7); opacity: 0; } }
+    @keyframes boostGlow { 0%, 100% { box-shadow: 0 0 0 0 rgba(139,92,246,0); } 50% { box-shadow: 0 0 18px 4px rgba(139,92,246,0.55); } }
+    .boost-wrap { position: relative; }
+    .boost-ring { position: absolute; inset: 0; border-radius: 16px; border: 2px solid #8B5CF6; animation: boostPing 2.4s ease-out infinite; pointer-events: none; }
+    .boost-icon { animation: boostGlow 2.4s ease-out infinite; }
+    @keyframes orbitSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes orbitSpinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes pulseCore { 0%, 100% { box-shadow: 0 0 0 0 rgba(139,92,246,0.5); } 50% { box-shadow: 0 0 0 18px rgba(139,92,246,0); } }
+    @keyframes loopFlow { 0% { stroke-dashoffset: 240; } 100% { stroke-dashoffset: 0; } }
+    .orbit-ring { animation: orbitSpin 18s linear infinite; }
+    .orbit-ring-rev { animation: orbitSpinRev 22s linear infinite; }
+    .pulse-core { animation: pulseCore 2.4s ease-out infinite; }
+    .loop-path { stroke-dasharray: 8 6; animation: loopFlow 3.5s linear infinite; }
+    @keyframes matrixBlink { 0%, 100% { opacity: 0.2; transform: scale(0.85); } 50% { opacity: 1; transform: scale(1); } }
+    @keyframes radarPing { 0% { transform: scale(0.5); opacity: 0.7; } 100% { transform: scale(2.1); opacity: 0; } }
+    @keyframes signalDotMove { 0% { offset-distance: 0%; opacity: 0; } 8% { opacity: 1; } 92% { opacity: 1; } 100% { offset-distance: 100%; opacity: 0; } }
+    .matrix-dot { animation: matrixBlink 1.8s ease-in-out infinite; }
+    .radar-ring { position: absolute; inset: 0; border-radius: 50%; border: 1.5px solid #EC4899; animation: radarPing 2.6s ease-out infinite; }
+    .signal-dot-a { offset-path: path('M90,240 C90,190 140,170 200,160'); animation: signalDotMove 2.2s linear infinite; }
+    .signal-dot-b { offset-path: path('M330,240 C330,190 280,170 220,160'); animation: signalDotMove 2.2s linear infinite; animation-delay: 1.1s; }
+    .signal-dot-c { offset-path: path('M210,188 L210,72'); animation: signalDotMove 1.6s linear infinite; animation-delay: 0.4s; }
+    .signal-dot-c2 { offset-path: path('M210,188 L210,72'); animation: signalDotMove 1.6s linear infinite; animation-delay: 1.2s; }
+    .eco-dot-1 { offset-path: path('M120,45 L280,45'); animation: signalDotMove 2.4s linear infinite; }
+    .eco-dot-2 { offset-path: path('M290,60 L220,180'); animation: signalDotMove 2.4s linear infinite; animation-delay: 0.8s; }
+    .eco-dot-3 { offset-path: path('M180,180 L110,60'); animation: signalDotMove 2.4s linear infinite; animation-delay: 1.6s; }
+    .eco-node-pulse { animation: pulseCore 2.8s ease-out infinite; }
+    @keyframes convergeA { 0% { transform: translate(-24px,-16px) scale(1); opacity: 0; } 12% { opacity: 1; } 65% { opacity: 1; } 100% { transform: translate(0,0) scale(0.2); opacity: 0; } }
+    @keyframes convergeB { 0% { transform: translate(24px,-16px) scale(1); opacity: 0; } 12% { opacity: 1; } 65% { opacity: 1; } 100% { transform: translate(0,0) scale(0.2); opacity: 0; } }
+    @keyframes convergeC { 0% { transform: translate(0,22px) scale(1); opacity: 0; } 12% { opacity: 1; } 65% { opacity: 1; } 100% { transform: translate(0,0) scale(0.2); opacity: 0; } }
+    @keyframes badgeLevelUp { 0%, 60% { transform: scale(1); } 78% { transform: scale(1.22); } 100% { transform: scale(1); } }
+    .conv-dot-a { animation: convergeA 2.6s ease-in infinite; }
+    .conv-dot-b { animation: convergeB 2.6s ease-in infinite; }
+    .conv-dot-c { animation: convergeC 2.6s ease-in infinite; }
+    .badge-levelup { animation: badgeLevelUp 2.6s ease-in-out infinite; }
+  </style>
+  <script src="./image-slot.js"></script>
+</helmet>
+
+<div style="position:relative">
+<sc-if value="{{ showIntro }}" hint-placeholder-val="{{ true }}">
+  <div style="position:fixed;inset:0;z-index:200;background:#000;display:flex;align-items:center;justify-content:center;opacity:{{ introOpacity }};transition:opacity 0.6s ease">
+    <video src="Black BG.mp4" autoplay="true" muted="true" playsinline="true" onEnded="{{ endIntro }}" style="width:100%;height:100%;object-fit:contain"></video>
+    <div onClick="{{ endIntro }}" style="position:absolute;bottom:32px;right:32px;cursor:pointer;background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.4);color:#fff;font-size:14px;font-weight:700;padding:10px 22px;border-radius:100px;backdrop-filter:blur(4px)">Skip Intro</div>
+  </div>
+</sc-if>
+
+<div style="position:relative;height:100vh;overflow:hidden;color:#14101F;opacity:{{ siteOpacity }};transition:opacity 0.9s ease">
+
+  <!-- NAV (fixed over all slides) -->
+  <div data-screen-label="Nav" onMouseEnter="{{ showNav }}" onMouseLeave="{{ scheduleHideNav }}" style="position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 24px;background:linear-gradient(180deg,rgba(255,255,255,0.55),rgba(255,255,255,0.28));backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);border-bottom:1px solid rgba(255,255,255,0.5);box-shadow:0 8px 32px -12px rgba(91,33,214,0.18), inset 0 1px 0 rgba(255,255,255,0.6);opacity:{{ navOpacity }};transform:{{ navTransform }};pointer-events:{{ navPointerEvents }};transition:opacity 0.35s ease, transform 0.35s ease">
+    <div style="font-size:clamp(16px,3.5vw,20px);font-weight:800;letter-spacing:-0.02em;flex-shrink:0">Social<span style="color:#8B5CF6">+</span></div>
+    <div id="om-nav-links" style="display:flex;align-items:center;gap:clamp(10px,2vw,16px);flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden">
+      <div onClick="{{ goTo }}" data-i="0" style="cursor:pointer;font-size:clamp(11px,2vw,13px);font-weight:600;color:#14101F;white-space:nowrap">About</div>
+      <div onClick="{{ goTo }}" data-i="6" style="cursor:pointer;font-size:clamp(11px,2vw,13px);font-weight:600;color:#14101F;white-space:nowrap">Marketing</div>
+      <div onClick="{{ goTo }}" data-i="13" style="cursor:pointer;font-size:clamp(11px,2vw,13px);font-weight:600;color:#14101F;white-space:nowrap">Affiliate</div>
+      <div onClick="{{ goTo }}" data-i="18" style="cursor:pointer;font-size:clamp(11px,2vw,13px);font-weight:600;color:#14101F;white-space:nowrap">Calculator</div>
+      <div onClick="{{ goTo }}" data-i="19" style="cursor:pointer;font-size:clamp(11px,2vw,13px);font-weight:600;color:#14101F;white-space:nowrap">Ambassadors</div>
+      <div onClick="{{ goTo }}" data-i="20" style="cursor:pointer;font-size:clamp(11px,2vw,13px);font-weight:600;color:#14101F;white-space:nowrap">Creators</div>
+      <div onClick="{{ goTo }}" data-i="21" style="cursor:pointer;font-size:clamp(11px,2vw,13px);font-weight:600;color:#14101F;white-space:nowrap">News</div>
+    </div>
+    <div style="display:none"></div>
+  </div>
+
+  <!-- hover strip to reveal nav -->
+  <div onMouseEnter="{{ showNav }}" style="position:fixed;top:0;left:0;right:0;height:18px;z-index:49"></div>
+
+  <!-- PREV / NEXT ARROWS -->
+  <div onClick="{{ prevSlide }}" style="position:fixed;left:clamp(8px,2vw,24px);top:50%;transform:translateY(-50%);z-index:60;width:clamp(38px,7vw,56px);height:clamp(38px,7vw,56px);border-radius:50%;background:rgba(20,16,31,0.7);border:1.5px solid rgba(255,255,255,0.35);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:clamp(18px,3.5vw,26px);font-weight:700;backdrop-filter:blur(6px);box-shadow:0 8px 24px -8px rgba(0,0,0,0.4)">‹</div>
+  <div onClick="{{ nextSlide }}" style="position:fixed;right:clamp(8px,2vw,24px);top:50%;transform:translateY(-50%);z-index:60;width:clamp(38px,7vw,56px);height:clamp(38px,7vw,56px);border-radius:50%;background:rgba(20,16,31,0.7);border:1.5px solid rgba(255,255,255,0.35);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:clamp(18px,3.5vw,26px);font-weight:700;backdrop-filter:blur(6px);box-shadow:0 8px 24px -8px rgba(0,0,0,0.4)">›</div>
+
+  <!-- HORIZONTAL SLIDE TRACK -->
+  <div id="om-track" ref="{{ trackRef }}" style="position:absolute;inset:0;display:flex;height:100vh;overflow-x:scroll;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth">
+
+    <!-- 1.1 ABOUT — SEGMENT OPENER -->
+    <div data-screen-label="About - Opener" style="flex:0 0 100vw;width:100vw;height:100vh;box-sizing:border-box;scroll-snap-align:start;position:relative;overflow:hidden;background:linear-gradient(150deg,#DCD3F6 0%,#EBD5EE 45%,#F6D6E3 100%);display:flex;align-items:center;justify-content:center;padding:48px">
+      <div style="position:absolute;top:-120px;left:50%;transform:translateX(-50%);width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,0.6),transparent 70%)"></div>
+      <div style="position:absolute;top:28px;left:32px;display:flex;align-items:center;gap:10px">
+        <div style="font-size:13px;font-weight:800;color:#5B21B6">01</div>
+        <div style="width:24px;height:1px;background:#5B21B6;opacity:0.4"></div>
+        <div style="font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#5B5566">Tentang Kami</div>
+      </div>
+      <div style="position:relative;text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px;padding:0 16px">
+        <div style="font-size:clamp(40px,10vw,64px);font-weight:800;letter-spacing:-0.02em;color:#14101F">Social<span style="background:linear-gradient(135deg,#8B5CF6,#EC4899);-webkit-background-clip:text;background-clip:text;color:transparent">+</span></div>
+        <div style="font-size:clamp(20px,5vw,32px);font-weight:800;letter-spacing:-0.01em;color:#14101F">More <span style="background:linear-gradient(135deg,#8B5CF6,#EC4899);-webkit-background-clip:text;background-clip:text;color:transparent">Growth.</span> More <span style="background:linear-gradient(135deg,#8B5CF6,#EC4899);-webkit-background-clip:text;background-clip:text;color:transparent">Possibilities.</span></div>
+      </div>
+    </div>
+
+    <!-- 1.2 ABOUT — THE PROBLEM -->
+    <div data-screen-label="About - The Problem" style="flex:0 0 100vw;width:100vw;height:100vh;box-sizing:border-box;scroll-snap-align:start;position:relative;overflow-y:auto;overflow-x:hidden;background:linear-gradient(150deg,#EDE7FB 0%,#F6E9F3 100%);display:flex;align-items:center;justify-content:center;padding:48px 20px">
+      <div style="position:relative;max-width:1080px;width:100%;margin:0 auto;display:flex;gap:56px;align-items:center;flex-wrap:wrap">
+        <div style="flex:1 1 460px;display:flex;flex-direction:column;gap:16px">
+          <div style="font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#8B5CF6">Realita Kreator Hari Ini</div>
+          <div style="font-size:clamp(26px,4.5vw,38px);font-weight:800;line-height:1.2;letter-spacing:-0.01em;color:#14101F">Banyak yang punya bakat dan konsistensi bikin konten. <span style="color:#7C3AED">Yang hilang adalah arah untuk mengubahnya jadi penghasilan.</span></div>
+          <div style="font-size:14px;line-height:1.6;color:#5B5566;max-width:440px">Tanpa sistem yang jelas, jam terbang di depan kamera tidak selalu berbanding lurus dengan pendapatan.</div>
+        </div>
+        <div style="flex:1 1 320px;display:flex;flex-direction:column;gap:12px">
+          <div style="background:rgba(255,255,255,0.7);border:1px solid rgba(255,255,255,0.9);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:6px">
+            <div style="font-size:13px;font-weight:700;color:#5B5566">Konten jalan terus</div>
+            <div style="font-size:13px;color:#8A8398">Tanpa arah monetisasi yang konsisten</div>
+          </div>
+          <div style="background:rgba(255,255,255,0.7);border:1px solid rgba(255,255,255,0.9);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:6px">
+            <div style="font-size:13px;font-weight:700;color:#5B5566">Skill terus berkembang</div>
+            <div style="font-size:13px;color:#8A8398">Tanpa jenjang karier yang terukur</div>
+          </div>
+          <div style="background:linear-gradient(135deg,#8B5CF6,#EC4899);border-radius:18px;padding:22px;color:#fff;display:flex;flex-direction:column;gap:4px">
+            <div style="font-size:14px;font-weight:800">Social+ mengisi celah itu</div>
+            <div style="font-size:12px;opacity:0.9">Sistem, teknologi, dan komunitas dalam satu tempat</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1.3 ABOUT - BELAJAR/BANGUN KONTEN -->
+    <div data-screen-label="About - Belajar Bangun Konten" style="flex:0 0 100vw;width:100vw;height:100vh;box-sizing:border-box;scroll-snap-align:start;position:relative;overflow-y:auto;overflow-x:hidden;background:linear-gradient(150deg,#EDE7FB 0%,#F6E9F3 100%);display:flex;align-items:center;justify-content:center;padding:48px 20px">
+      <div style="position:absolute;bottom:-140px;left:-100px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(139,92,246,0.18),transparent 70%)"></div>
+      <div style="position:relative;max-width:1080px;width:100%;margin:0 auto;display:flex;gap:56px;align-items:center;justify-content:center;flex-wrap:wrap">
+        <div style="flex:1 1 420px;display:flex;flex-direction:column;gap:22px;max-width:480px">
+          <div style="font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#8B5CF6">Empat Langkah Bertumbuh</div>
+          <div style="display:flex;flex-direction:column;gap:6px">
+            <div style="display:flex;align-items:baseline;gap:12px"><span style="font-size:15px;font-weight:800;color:#C9B7F0">01</span><span style="font-size:clamp(22px,3.6vw,30px);font-weight:800;color:#6D6CE0">Belajar</span></div>
+            <div style="display:flex;align-items:baseline;gap:12px"><span style="font-size:15px;font-weight:800;color:#C9B7F0">02</span><span style="font-size:clamp(22px,3.6vw,30px);font-weight:800;color:#7C5CE8">Bangun Konten</span></div>
+            <div style="display:flex;align-items:baseline;gap:12px"><span style="font-size:15px;font-weight:800;color:#C9B7F0">03</span><span style="font-size:clamp(22px,3.6vw,30px);font-weight:800;color:#8C4CEA">Raih Penghasilan</span></div>
+            <div style="display:flex;align-items:baseline;gap:12px"><span style="font-size:15px;font-weight:800;color:#C9B7F0">04</span><span style="font-size:clamp(22px,3.6vw,30px);font-weight:800;color:#9C3CEA">Pimpin Pertumbuhan</span></div>
+          </div>
+          <div style="font-size:14px;line-height:1.6;font-weight:600;color:#5B5566;max-width:400px">Bangun konten yang bertumbuh, ciptakan traffic, hasilkan income dan pimpin tim yang berkembang.</div>
+        </div>
+        <div style="position:relative;flex:0 0 auto;width:min(100%,300px)">
+          <div style="position:absolute;inset:10%;border-radius:50%;background:radial-gradient(circle,rgba(139,92,246,0.35),transparent 70%);filter:blur(20px);z-index:0"></div>
+          <image-slot id="about-app-mockup" src="{{ resAboutAppMockup }}" style="position:relative;z-index:1;width:100%;aspect-ratio:634/829" shape="rounded" radius="24" fit="contain" placeholder="App screenshot"></image-slot>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1.4 ABOUT - TEKNOLOGI SOCIAL+ (DIAGRAM) -->
+    <div data-screen-label="About - Teknologi Social+" style="flex:0 0 100vw;width:100vw;height:100vh;box-sizing:border-box;scroll-snap-align:start;position:relative;overflow-y:auto;overflow-x:hidden;background:linear-gradient(150deg,#EDE7FB 0%,#F6E9F3 100%);display:flex;align-items:center;justify-content:center;padding:48px 20px">
+      <div style="position:relative;max-width:1080px;width:100%;margin:0 auto;display:flex;gap:40px;align-items:center;flex-wrap:wrap">
+        <div style="flex:1 1 380px;display:flex;flex-direction:column;gap:16px">
+          <div style="font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#8B5CF6">Di Balik Layar</div>
+          <div style="font-size:clamp(26px,4.5vw,34px);font-weight:800;letter-spacing:-0.01em;color:#14101F">Teknologi <span style="color:#7C3AED">Social+</span></div>
+          <div style="display:flex;flex-direction:column;gap:12px;margin-top:4px">
+            <div style="display:flex;gap:12px;align-items:flex-start">
+              <div style="flex-shrink:0;width:8px;height:8px;border-radius:2px;background:#7C3AED;margin-top:6px;transform:rotate(45deg)"></div>
+              <div>
+                <div style="font-size:13.5px;font-weight:800;color:#14101F">NRM™ — Neural Redirect Matrix</div>
+                <div style="font-size:12.5px;line-height:1.55;color:#5B5566">Membaca hubungan antara audiens, konten, dan perilaku untuk tahu apa yang disukai dan kapan waktu terbaik memposting — lalu mengarahkan konten ke jalur yang paling relevan.</div>
+              </div>
+            </div>
+            <div style="display:flex;gap:12px;align-items:flex-start">
+              <div style="flex-shrink:0;width:8px;height:8px;border-radius:50%;background:#EC4899;margin-top:6px"></div>
+              <div>
+                <div style="font-size:13.5px;font-weight:800;color:#14101F">SEA™ — Sentient Exposure Amplifier</div>
+                <div style="font-size:12.5px;line-height:1.55;color:#5B5566">Mengukur makna dan kualitas respons audiens, memastikan pesan dipahami dengan benar, lalu memperkuat eksposur pada konten yang menjaga citra brand tetap positif.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div style="flex:1 1 380px;display:flex;flex-direction:column;align-items:center;gap:6px">
+          <div style="position:relative;width:100%;max-width:420px;height:320px">
+            <svg viewBox="0 0 420 320" style="position:absolute;inset:0;width:100%;height:100%;z-index:1">
+              <defs>
+                <marker id="arrowPurple" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#8B5CF6"/></marker>
+                <marker id="arrowPink" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#EC4899"/></marker>
+                <marker id="arrowAmber" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#F59E0B"/></marker>
+              </defs>
+              <path d="M90,300 C90,250 140,230 198,222" stroke="#8B5CF6" stroke-width="2" fill="none" opacity="0.5" marker-end="url(#arrowPurple)"/>
+              <path d="M330,300 C330,250 280,230 222,222" stroke="#EC4899" stroke-width="2" fill="none" opacity="0.5" marker-end="url(#arrowPink)"/>
+              <path d="M210,188 L210,72" stroke="#F59E0B" stroke-width="2.5" fill="none" opacity="0.55" marker-end="url(#arrowAmber)"/>
+              <circle class="signal-dot-a" r="4" fill="#8B5CF6"/>
+              <circle class="signal-dot-b" r="4" fill="#EC4899"/>
+              <circle class="signal-dot-c" r="4.5" fill="#F59E0B"/>
+              <circle class="signal-dot-c2" r="3.5" fill="#FBBF24"/>
+            </svg>
+
+            <div style="position:absolute;top:198px;left:16px;width:140px;font-size:9px;line-height:1.4;font-weight:700;color:#6D28D9;text-align:left">⚡ AI Compute Power<br/><span style="font-weight:600;color:#8A8398">NRM™ + SEA™ → Social+</span></div>
+            <div style="position:absolute;top:112px;left:268px;width:140px;font-size:9px;line-height:1.4;font-weight:700;color:#B45309;text-align:left">📈 Views &amp; Traffic<br/><span style="font-weight:600;color:#8A8398">Social+ → Soplé</span></div>
+
+            <!-- Soplé node: where Social+ boosts views -->
+            <div style="position:absolute;top:0;left:50%;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:4px">
+              <div class="boost-wrap">
+                <div class="boost-ring" style="border-radius:14px"></div>
+                <div class="boost-icon" style="width:60px;height:60px;border-radius:14px;background:linear-gradient(135deg,#EC4899,#F472B6);display:flex;align-items:center;justify-content:center;color:#fff;font-size:22px;font-weight:800">▶</div>
+              </div>
+              <div style="font-size:11px;font-weight:800;color:#DB2777">Soplé</div>
+              <div style="font-size:9px;font-weight:700;color:#8A8398">Menerima views &amp; traffic</div>
+            </div>
+
+            <div class="pulse-core" style="position:absolute;top:100px;left:50%;transform:translateX(-50%);z-index:3;width:88px;height:88px;border-radius:50%;background:linear-gradient(135deg,#6D28D9,#EC4899);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:14px;text-align:center">Social+</div>
+
+            <!-- NRM node: matrix grid reading data relationships, feeding up into the core -->
+            <div style="position:absolute;bottom:8px;left:10px;z-index:2;background:#fff;border:1px solid rgba(139,92,246,0.25);border-radius:14px;padding:10px 12px;display:flex;flex-direction:column;align-items:center;gap:6px;box-shadow:0 8px 20px -10px rgba(91,33,214,0.35)">
+              <div style="display:grid;grid-template-columns:repeat(3,7px);grid-template-rows:repeat(3,7px);gap:3px">
+                <div class="matrix-dot" style="background:#8B5CF6;border-radius:2px;animation-delay:0s"></div>
+                <div class="matrix-dot" style="background:#C4B5FD;border-radius:2px;animation-delay:0.15s"></div>
+                <div class="matrix-dot" style="background:#8B5CF6;border-radius:2px;animation-delay:0.3s"></div>
+                <div class="matrix-dot" style="background:#C4B5FD;border-radius:2px;animation-delay:0.45s"></div>
+                <div class="matrix-dot" style="background:#8B5CF6;border-radius:2px;animation-delay:0.6s"></div>
+                <div class="matrix-dot" style="background:#C4B5FD;border-radius:2px;animation-delay:0.75s"></div>
+                <div class="matrix-dot" style="background:#8B5CF6;border-radius:2px;animation-delay:0.9s"></div>
+                <div class="matrix-dot" style="background:#C4B5FD;border-radius:2px;animation-delay:1.05s"></div>
+                <div class="matrix-dot" style="background:#8B5CF6;border-radius:2px;animation-delay:1.2s"></div>
+              </div>
+              <div style="font-size:11px;font-weight:800;color:#7C3AED">NRM™</div>
+            </div>
+
+            <!-- SEA node: radar pings amplifying exposure, feeding up into the core -->
+            <div style="position:absolute;bottom:8px;right:10px;z-index:2;background:#fff;border:1px solid rgba(236,72,153,0.25);border-radius:14px;padding:10px 14px;display:flex;flex-direction:column;align-items:center;gap:6px;box-shadow:0 8px 20px -10px rgba(219,39,119,0.35)">
+              <div style="position:relative;width:26px;height:26px;display:flex;align-items:center;justify-content:center">
+                <div class="radar-ring" style="animation-delay:0s"></div>
+                <div class="radar-ring" style="animation-delay:0.9s"></div>
+                <div style="position:relative;width:8px;height:8px;border-radius:50%;background:#EC4899"></div>
+              </div>
+              <div style="font-size:11px;font-weight:800;color:#DB2777">SEA™</div>
+            </div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:4px;align-items:center;max-width:360px">
+            <div style="display:flex;align-items:center;gap:6px;font-size:11px;font-weight:700;color:#6D28D9"><span style="width:8px;height:8px;border-radius:50%;background:#8B5CF6;flex-shrink:0"></span>NRM™ &amp; SEA™ menyalurkan tenaga komputasi AI ke Social+</div>
+            <div style="display:flex;align-items:center;gap:6px;font-size:11px;font-weight:700;color:#B45309"><span style="width:8px;height:8px;border-radius:50%;background:#F59E0B;flex-shrink:0"></span>Social+ menyalurkan views &amp; traffic ke Soplé</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1.5 ABOUT - ACADEMY -->
+    <div data-screen-label="About - Academy" style="flex:0 0 100vw;width:100vw;height:100vh;box-sizing:border-box;scroll-snap-align:start;position:relative;overflow-y:auto;overflow-x:hidden;background:linear-gradient(150deg,#EDE7FB 0%,#F6E9F3 100%);display:flex;align-items:center;justify-content:center;padding:48px 20px">
+      <div style="position:relative;max-width:1080px;width:100%;margin:0 auto;display:flex;gap:48px;align-items:center;flex-wrap:wrap">
+        <div style="flex:1 1 420px;display:flex;flex-direction:column;gap:16px">
+          <div style="font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#8B5CF6">Belajar Bersama</div>
+          <div style="font-size:clamp(26px,4.5vw,34px);font-weight:800;letter-spacing:-0.01em;color:#14101F">Social+ <span style="color:#7C3AED">Academy</span></div>
+          <div style="font-size:14px;line-height:1.6;color:#3D3750;max-width:420px">Program pembelajaran untuk membangun creator yang kompeten dan siap berkembang, dari konten sampai personal branding.</div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <div style="border:1.5px solid #C9A6F0;color:#7C3AED;font-size:13px;font-weight:700;padding:8px 18px;border-radius:100px">Content Creation</div>
+            <div style="border:1.5px solid #C9A6F0;color:#7C3AED;font-size:13px;font-weight:700;padding:8px 18px;border-radius:100px">AI Class</div>
+            <div style="border:1.5px solid #C9A6F0;color:#7C3AED;font-size:13px;font-weight:700;padding:8px 18px;border-radius:100px">Video Editing</div>
+            <div style="border:1.5px solid #C9A6F0;color:#7C3AED;font-size:13px;font-weight:700;padding:8px 18px;border-radius:100px">Personal Branding</div>
+            <div style="border:1.5px solid #C9A6F0;color:#7C3AED;font-size:13px;font-weight:700;padding:8px 18px;border-radius:100px">Traffic Strategy</div>
+          </div>
+        </div>
+        <image-slot id="academy-photo" style="width:min(100%,400px);aspect-ratio:4/3" shape="rounded" radius="20" fit="cover" placeholder="Academy class photo"></image-slot>
+      </div>
+    </div>
+
+    <!-- 1.6 ABOUT - STAFF INTRO VIDEO -->
+    <div data-screen-label="About - Staff Intro" style="flex:0 0 100vw;width:100vw;height:100vh;box-sizing:border-box;scroll-snap-align:start;position:relative;overflow-y:auto;overflow-x:hidden;background:linear-gradient(160deg,#1A1425,#2A1F3D);display:flex;align-items:center;justify-content:center;padding:48px 20px">
+      <div style="position:absolute;top:-80px;right:-80px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(139,92,246,0.25),transparent 70%)"></div>
+      <div style="position:relative;max-width:800px;margin:0 auto;text-align:center;display:flex;flex-direction:column;align-items:center;gap:20px">
+        <div style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.18);padding:8px 18px;border-radius:100px;color:#C4A9F5;font-size:13px;font-weight:700;letter-spacing:0.04em;text-transform:uppercase">About Social+</div>
+        <div style="font-size:34px;line-height:1.15;font-weight:800;color:#fff;letter-spacing:-0.01em">Perkenalan dari Tim Kami</div>
+        <div style="position:relative;width:100%;max-width:640px;border-radius:20px;overflow:hidden;box-shadow:0 20px 50px -20px rgba(0,0,0,0.6)">
+          <image-slot id="video-staff-intro" style="width:100%;aspect-ratio:16/9" shape="rect" placeholder="Video introduction by our staff"></image-slot>
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none">
+            <div style="width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,0.92);display:flex;align-items:center;justify-content:center">
+              <div style="width:0;height:0;border-top:11px solid transparent;border-bottom:11px solid transparent;border-left:18px solid #6D28D9;margin-left:3px"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2.1 MARKETING — SEGMENT OPENER -->
+    <div data-screen-label="Marketing - Opener" style="flex:0 0 100vw;width:100vw;height:100vh;box-sizing:border-box;scroll-snap-align:start;position:relative;overflow:hidden;background:linear-gradient(150deg,#4C1D95 0%,#6D28D9 55%,#8B5CF6 100%);display:flex;align-items:center;justify-content:center;padding:48px">
+      <div style="position:absolute;bottom:-160px;right:-100px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,0.15),transparent 70%)"></div>
+      <div style="position:absolute;top:28px;left:32px;display:flex;align-items:center;gap:10px">
+        <div style="font-size:13px;font-weight:800;color:#fff">02</div>
+        <div style="width:24px;height:1px;background:#fff;opacity:0.4"></div>
+        <div style="font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:rgba(255,255,255,0.75)">Sistem Marketing</div>
+      </div>
+      <div style="position:relative;text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px;padding:0 16px;max-width:720px">
+        <div style="font-size:clamp(30px,7vw,48px);font-weight:800;letter-spacing:-0.02em;color:#fff;line-height:1.15">Dari konten ke penghasilan, dalam satu ekosistem.</div>
+        <div style="font-size:15px;font-weight:600;color:rgba(255,255,255,0.8);max-width:520px">Lihat bagaimana Social+ dan Soplé bekerja sama mengubah views jadi Rupiah.</div>
+      </div>
+    </div>
+
+    <!-- 2.2 MARKETING - ECOSYSTEM -->
+    <div data-screen-label="Marketing - Ecosystem" style="flex:0 0 100vw;width:100vw;height:100vh;box-sizing:border-box;scroll-snap-align:start;background:linear-gradient(150deg,#EDE7FB 0%,#F6E9F3 100%);display:flex;align-items:center;justify-content:center;padding:40px 20px;overflow-y:auto">
+      <div style="max-width:1080px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:22px">
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <div style="font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#8B5CF6">Bagaimana Semuanya Terhubung</div>
+          <div style="font-size:clamp(24px,4.5vw,32px);font-weight:800;letter-spacing:-0.01em;color:#14101F">Ekosistem yang <span style="color:#EC4899">Membuat Semua Bertumbuh</span></div>
+          <div style="border:1.5px solid #C9A6F0;border-radius:12px;padding:12px 16px;font-size:13px;line-height:1.55;color:#3D3750;background:rgba(255,255,255,0.5);max-width:760px">Social+, Soplé, dan para member saling memperkuat untuk menciptakan pertumbuhan bersama. Semakin banyak creator bertumbuh, semakin besar ekosistem berkembang.</div>
+        </div>
+
+        <div style="display:flex;gap:36px;flex-wrap:wrap;align-items:center">
+          <div style="position:relative;flex:1 1 320px;max-width:400px;height:230px">
+            <svg viewBox="0 0 400 230" style="position:absolute;inset:0;width:100%;height:100%">
+              <path class="loop-path" d="M120,45 L280,45" stroke="#8B5CF6" stroke-width="2" fill="none" opacity="0.5"/>
+              <path class="loop-path" d="M290,60 L220,180" stroke="#8B5CF6" stroke-width="2" fill="none" opacity="0.5"/>
+              <path class="loop-path" d="M180,180 L110,60" stroke="#8B5CF6" stroke-width="2" fill="none" opacity="0.5"/>
+              <circle class="eco-dot-1" r="4.5" fill="#7C3AED"/>
+              <circle class="eco-dot-2" r="4.5" fill="#EC4899"/>
+              <circle class="eco-dot-3" r="4.5" fill="#8B5CF6"/>
+            </svg>
+            <div class="eco-node-pulse" style="position:absolute;top:0;left:6px;background:#fff;border:1.5px solid #C4B0F0;border-radius:14px;padding:10px 16px;display:flex;flex-direction:column;gap:2px;box-shadow:0 6px 16px -10px rgba(91,33,214,0.3)">
+              <div style="font-size:16px;font-weight:800;color:#14101F">Social<span style="color:#8B5CF6">+</span></div>
+              <div style="font-size:9.5px;color:#8A8398">Edukasi • Komunitas • Traffic</div>
+            </div>
+            <div class="eco-node-pulse" style="position:absolute;top:0;right:6px;background:#fff;border:1.5px solid #F5B0C4;border-radius:14px;padding:10px 16px;display:flex;flex-direction:column;gap:2px;box-shadow:0 6px 16px -10px rgba(236,72,153,0.3);animation-delay:0.9s">
+              <div style="font-size:16px;font-weight:800;color:#EC4899">Soplé</div>
+              <div style="font-size:9.5px;color:#8A8398">Reward • Traffic • Exposure</div>
+            </div>
+            <div class="eco-node-pulse" style="position:absolute;bottom:0;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,#6D28D9,#8B5CF6);color:#fff;border-radius:14px;padding:12px 22px;display:flex;flex-direction:column;align-items:center;gap:2px;box-shadow:0 8px 20px -10px rgba(91,33,214,0.4);animation-delay:1.8s">
+              <div style="font-size:15px;font-weight:800">Member</div>
+              <div style="font-size:9.5px;opacity:0.85">Konten • Aktivitas • Pertumbuhan</div>
+            </div>
+          </div>
+
+          <div style="flex:1 1 360px;display:flex;flex-direction:column;gap:12px">
+            <div style="display:flex;flex-direction:column;gap:4px">
+              <div style="align-self:flex-start;background:#6D28D9;color:#fff;font-size:12px;font-weight:700;padding:6px 14px;border-radius:100px">Official Partnership | Social+ &amp; Soplé</div>
+              <div style="font-size:12.5px;line-height:1.5;color:#3D3750">Social+ menjadi mitra resmi Soplé untuk membangun ekosistem creator yang lebih besar.</div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:4px">
+              <div style="align-self:flex-start;background:#6D28D9;color:#fff;font-size:12px;font-weight:700;padding:6px 14px;border-radius:100px">Ekosistem Creator | Soplé &amp; Pengguna</div>
+              <div style="font-size:12.5px;line-height:1.5;color:#3D3750">Soplé menyediakan platform, sementara member membangun konten, traffic, dan aktivitas yang menciptakan pertumbuhan bersama.</div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:4px">
+              <div style="align-self:flex-start;background:#6D28D9;color:#fff;font-size:12px;font-weight:700;padding:6px 14px;border-radius:100px">Boosting | Pengguna &amp; Social+</div>
+              <div style="font-size:12.5px;line-height:1.5;color:#3D3750">Melalui Social+, creator memperoleh dukungan traffic sehingga konten memiliki peluang menjangkau lebih banyak audiens.</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center">
+          <div style="background:#14101F;color:#fff;font-size:12px;font-weight:700;padding:9px 16px;border-radius:10px;white-space:nowrap">Traffic bertumbuh</div>
+          <div style="width:20px;height:1px;background:#C9B7F0;flex-shrink:0"></div>
+          <div style="background:#14101F;color:#fff;font-size:12px;font-weight:700;padding:9px 16px;border-radius:10px;white-space:nowrap">Konten berkembang</div>
+          <div style="width:20px;height:1px;background:#C9B7F0;flex-shrink:0"></div>
+          <div style="background:#14101F;color:#fff;font-size:12px;font-weight:700;padding:9px 16px;border-radius:10px;white-space:nowrap">Lebih banyak reward</div>
+          <div style="width:20px;height:1px;background:#C9B7F0;flex-shrink:0"></div>
+          <div style="background:#14101F;color:#fff;font-size:12px;font-weight:700;padding:9px 16px;border-radius:10px;white-space:nowrap">Reward meningkat</div>
+          <div style="width:20px;height:1px;background:#C9B7F0;flex-shrink:0"></div>
+          <div style="background:#14101F;color:#fff;font-size:12px;font-weight:700;padding:9px 16px;border-radius:10px;white-space:nowrap">Ekosistem semakin kuat</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2.3 MARKETING - HOW SOCIAL+ WORKS (STEPPER) -->
+    <div data-screen-label="Marketing - How It Works" style="flex:0 0 100vw;width:100vw;height:100vh;box-sizing:border-box;scroll-snap-align:start;position:relative;overflow-y:auto;overflow-x:hidden;background:linear-gradient(150deg,#EDE7FB 0%,#F6E9F3 100%);display:flex;align-items:center;justify-content:center;padding:40px 20px">
+      <div style="max-width:1000px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:24px">
+        <div style="font-size:clamp(24px,4.5vw,30px);font-weight:800;text-align:center;color:#14101F">Bagaimana <span style="background:linear-gradient(135deg,#6D28D9,#8B5CF6);-webkit-background-clip:text;background-clip:text;color:transparent">Social+</span> Bekerja</div>
+        <div style="display:flex;gap:28px;align-items:center;justify-content:center;flex-wrap:wrap">
+          <sc-for list="{{ howSteps }}" as="step" hint-placeholder-count="5">
+            <div onClick="{{ step.select }}" style="cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;transition:transform 0.25s ease;transform:{{ step.scale }}">
+              <div style="width:22px;height:22px;border-radius:50%;background:{{ step.dotColor }};color:#fff;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center">{{ step.num }}</div>
+              <sc-if value="{{ step.isFinal }}" hint-placeholder-val="{{ false }}">
+                <div style="{{ step.imgStyle }};border-radius:16px;background:linear-gradient(160deg,#1B1526,#241A33);border:1px solid rgba(236,72,153,0.35);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:12px;box-sizing:border-box;position:relative;overflow:hidden">
+                  <div style="position:absolute;top:-30%;left:-20%;width:140%;height:140%;background:radial-gradient(circle,rgba(236,72,153,0.25),transparent 60%);pointer-events:none"></div>
+                  <div style="position:relative;font-size:9px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#F0ABFC">Traffic &amp; Earnings</div>
+                  <div style="position:relative;display:flex;align-items:flex-end;gap:3px;height:38px">
+                    <div style="width:6px;height:40%;border-radius:2px;background:#8B5CF6"></div>
+                    <div style="width:6px;height:60%;border-radius:2px;background:#A78BFA"></div>
+                    <div style="width:6px;height:50%;border-radius:2px;background:#8B5CF6"></div>
+                    <div style="width:6px;height:85%;border-radius:2px;background:#EC4899"></div>
+                    <div style="width:6px;height:100%;border-radius:2px;background:#F472B6"></div>
+                  </div>
+                  <div style="position:relative;font-size:15px;font-weight:800;color:#fff">Rp 12,4jt</div>
+                  <div style="position:relative;font-size:8px;font-weight:600;color:#C4B5FD">Estimasi bulanan</div>
+                </div>
+              </sc-if>
+              <sc-if value="{{ step.notFinal }}" hint-placeholder-val="{{ true }}">
+                <image-slot id="{{ step.slotId }}" src="{{ step.src }}" style="{{ step.imgStyle }}" shape="rounded" radius="16" fit="cover" placeholder="{{ step.placeholder }}"></image-slot>
+              </sc-if>
+              <div style="font-size:11.5px;font-weight:700;text-align:center;color:{{ step.labelColor }};max-width:120px;line-height:1.3">{{ step.label }}</div>
+            </div>
+          </sc-for>
+        </div>
+        <div style="text-align:center;font-size:15px;font-weight:700;color:#14101F">Daftar, hubungkan, unggah, boost dan hasilkan.</div>
+      </div>
+    </div>
+
+    <!-- 2.4 MARKETING - PILIHAN PAKET -->
+    <div data-screen-label="Marketing - Pilihan Paket" style="flex:0 0 100vw;width:100vw;height:100vh;box-sizing:border-box;scroll-snap-align:start;background:linear-gradient(150deg,#EDE7FB 0%,#F6E9F3 100%);display:flex;align-items:center;justify-content:center;padding:40px 20px;overflow-y:auto">
+      <div style="max-width:1080px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:22px">
+        <div style="text-align:center;display:flex;flex-direction:column;gap:4px">
+          <div style="font-size:13px;font-weight:700;color:#7C3AED">Pilih Strategi Pertumbuhanmu</div>
+          <div style="font-size:32px;font-weight:800;color:#14101F">Pilihan <span style="color:#7C3AED">Paket</span></div>
+        </div>
+        <div style="display:flex;gap:18px;flex-wrap:wrap;justify-content:center;align-items:flex-end">
+          <div style="flex:1 1 240px;max-width:280px;background:#fff;border:1.5px solid #DDD3F5;border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
+            <div style="background:#EDE7FB;color:#6D28D9;font-weight:800;font-size:17px;text-align:center;padding:16px">Sprint</div>
+            <div style="padding:18px;display:flex;flex-direction:column;gap:10px;font-size:12.5px;color:#3D3750;flex:1">
+              <div style="display:flex;justify-content:space-between"><span>Durasi Langganan</span><b>1+1 Bulan</b></div>
+              <div style="display:flex;justify-content:space-between"><span>Cashback Langganan</span><b>1 Bulan</b></div>
+              <div style="display:flex;justify-content:space-between"><span>Periode Reward</span><b>1 Bulan</b></div>
+              <div style="margin-top:auto;background:#F5F1FC;border-radius:10px;padding:12px;text-align:center;display:flex;flex-direction:column;gap:2px">
+                <div style="font-size:11px;font-weight:700;color:#6D28D9">Bonus Reward atas Pembelian Paket</div>
+                <div style="font-size:24px;font-weight:800;color:#6D28D9">20%</div>
+              </div>
+            </div>
+          </div>
+          <div style="flex:1 1 260px;max-width:320px;background:#fff;border:2.5px solid #8B5CF6;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 20px 44px -18px rgba(91,33,214,0.4);transform:translateY(-10px)">
+            <div style="text-align:center;background:linear-gradient(135deg,#EC4899,#F472B6);color:#fff;font-size:11px;font-weight:800;letter-spacing:0.05em;text-transform:uppercase;padding:6px">Direkomendasikan</div>
+            <div style="background:linear-gradient(135deg,#6D28D9,#8B5CF6);color:#fff;font-weight:800;font-size:19px;text-align:center;padding:18px">Growth</div>
+            <div style="padding:22px;display:flex;flex-direction:column;gap:12px;font-size:13.5px;color:#3D3750;flex:1">
+              <div style="display:flex;justify-content:space-between"><span>Durasi Langganan</span><b>2+2 Bulan</b></div>
+              <div style="display:flex;justify-content:space-between"><span>Cashback Langganan</span><b>2 Bulan</b></div>
+              <div style="display:flex;justify-content:space-between"><span>Periode Reward</span><b>2 Bulan</b></div>
+              <div style="margin-top:auto;background:#F5F1FC;border-radius:10px;padding:14px;text-align:center;display:flex;flex-direction:column;gap:2px">
+                <div style="font-size:11px;font-weight:700;color:#7C3AED">Bonus Reward atas Pembelian Paket</div>
+                <div style="font-size:30px;font-weight:800;color:#7C3AED">50%</div>
+              </div>
+            </div>
+          </div>
+          <div style="flex:1 1 240px;max-width:280px;background:#14101F;border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
+            <div style="background:linear-gradient(135deg,#EC4899,#F97316);color:#fff;font-weight:800;font-size:17px;text-align:center;padding:16px">Scale</div>
+            <div style="padding:18px;display:flex;flex-direction:column;gap:10px;font-size:12.5px;color:rgba(255,255,255,0.75);flex:1">
+              <div style="display:flex;justify-content:space-between"><span>Durasi Langganan</span><b style="color:#fff">3+3 Bulan</b></div>
+              <div style="display:flex;justify-content:space-between"><span>Cashback Langganan</span><b style="color:#fff">3 Bulan</b></div>
+              <div style="display:flex;justify-content:space-between"><span>Periode Reward</span><b style="color:#fff">3 Bulan</b></div>
+              <div style="margin-top:auto;background:rgba(255,255,255,0.08);border-radius:10px;padding:12px;text-align:center;display:flex;flex-direction:column;gap:2px">
+                <div style="font-size:11px;font-weight:700;color:#F9A8D4">Bonus Reward atas Pembelian Paket</div>
+                <div style="font-size:24px;font-weight:800;color:#F9A8D4">100%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:8px;align-items:center">
+          <div style="border:1.5px solid #C9A6F0;border-radius:100px;padding:10px 24px;font-size:13px;font-weight:700;color:#14101F;background:rgba(255,255,255,0.6)">Mulai dari: <span style="color:#7C3AED">Rp300.000</span> hingga <span style="color:#EC4899">Rp15.000.000</span></div>
+          <div style="font-size:13px;font-weight:700;color:#14101F;text-align:center">Semakin panjang durasi yang dipilih, semakin besar potensi reward yang bisa diperoleh</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2.5 MARKETING - PAYOFF -->
+    <div data-screen-label="Marketing - Payoff" style="flex:0 0 100vw;width:100vw;height:100vh;box-sizing:border-box;scroll-snap-align:start;background:linear-gradient(150deg,#EDE7FB 0%,#F6E9F3 100%);display:flex;align-items:center;justify-content:center;padding:48px 20px;overflow-y:auto">
+      <div style="max-width:720px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:18px;align-items:center;text-align:center">
+        <div style="font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#8B5CF6">Hasil Sistem Ini</div>
+        <div style="font-size:clamp(48px,10vw,80px);font-weight:800;letter-spacing:-0.02em;background:linear-gradient(135deg,#6D28D9,#EC4899);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1">XX.XXX+</div>
+        <div style="font-size:16px;font-weight:700;color:#14101F">creator sudah bergabung dengan Social+</div>
+        <div style="font-size:12px;color:#8A8398;border:1px dashed #C9A6F0;border-radius:100px;padding:8px 18px">Ganti dengan angka riil (creator, GMV, atau reach)</div>
+      </div>
+    </div>
+
+    <!-- 2.6 MARKETING - INVESTMENT CONCEPT -->
+    <div data-screen-label="Marketing - Investment Concept" style="flex:0 0 100vw;width:100vw;height:100vh;box-sizing:border-box;scroll-snap-align:start;background:linear-gradient(150deg,#F6E9F3 0%,#EDE7FB 100%);display:flex;align-items:center;justify-content:center;padding:48px 20px;overflow-y:auto">
+      <div style="max-width:1100px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:22px">
+        <div style="text-align:center;display:flex;flex-direction:column;gap:6px;align-items:center">
+          <div style="font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#8B5CF6">Cara Berpikir yang Benar</div>
+          <div style="font-size:clamp(24px,4.2vw,32px);font-weight:800;letter-spacing:-0.01em;text-align:center">Boost video itu <span style="color:#EC4899">investasi</span>, bukan biaya</div>
+          <div style="font-size:13px;color:#5B5566;max-width:600px;text-align:center">Setiap video yang kamu boost adalah aset yang menghasilkan — dibandingkan dua jenis investasi yang sudah familiar.</div>
+        </div>
+
+        <div style="display:flex;gap:16px;flex-wrap:wrap">
+          <div style="flex:1 1 260px;background:#fff;border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px;box-shadow:0 8px 24px -14px rgba(91,33,214,0.15)">
+            <div style="width:38px;height:38px;border-radius:10px;background:#F5F1FC;display:flex;align-items:center;justify-content:center;font-size:18px">🏢</div>
+            <div style="font-size:15px;font-weight:800;color:#14101F">Investasi Bisnis</div>
+            <div style="font-size:12.5px;color:#5B5566;line-height:1.6">Banyak biaya tetap dan overhead — sewa, gaji, operasional. Tidak ada garansi bisnis akan laku.</div>
+          </div>
+          <div style="flex:1 1 260px;background:#fff;border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px;box-shadow:0 8px 24px -14px rgba(91,33,214,0.15)">
+            <div style="width:38px;height:38px;border-radius:10px;background:#F5F1FC;display:flex;align-items:center;justify-content:center;font-size:18px">🏠</div>
+            <div style="font-size:15px;font-weight:800;color:#14101F">Investasi Properti</div>
+            <div style="font-size:12.5px;color:#5B5566;line-height:1.6">Harus merawat properti dan cari penyewa sendiri. Butuh waktu dan tenaga terus-menerus.</div>
+          </div>
+          <div style="flex:1 1 260px;background:linear-gradient(135deg,#6D28D9,#EC4899);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px;box-shadow:0 12px 30px -12px rgba(109,40,217,0.4);color:#fff">
+            <div style="width:38px;height:38px;border-radius:10px;background:rgba(255,255,255,0.18);display:flex;align-items:center;justify-content:center;font-size:18px">🚀</div>
+            <div style="font-size:15px;font-weight:800">Social+ Booster</div>
+            <div style="font-size:12.5px;color:rgba(255,255,255,0.9);line-height:1.6">Boost video di Soplé — setiap views yang masuk langsung menjadi income. Tidak ada overhead, tidak perlu merawat apa pun.</div>
+          </div>
+        </div>
+
+        <div style="background:#14101F;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:16px">
+          <div style="text-align:center;font-size:12px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#A78BFA">Setiap Video = Satu Toko</div>
+          <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;align-items:stretch">
+            <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:14px;padding:18px 22px;display:flex;flex-direction:column;align-items:center;gap:6px;min-width:130px">
+              <div style="font-size:26px;font-weight:800;color:#fff">1<span style="color:#A78BFA;font-size:15px"> video</span></div>
+              <div style="font-size:11px;color:rgba(255,255,255,0.55)">=</div>
+              <div style="font-size:13px;font-weight:700;color:#EC4899">1 toko</div>
+            </div>
+            <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:14px;padding:18px 22px;display:flex;flex-direction:column;align-items:center;gap:6px;min-width:130px">
+              <div style="font-size:26px;font-weight:800;color:#fff">2<span style="color:#A78BFA;font-size:15px"> video</span></div>
+              <div style="font-size:11px;color:rgba(255,255,255,0.55)">=</div>
+              <div style="font-size:13px;font-weight:700;color:#EC4899">2 toko</div>
+            </div>
+            <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:14px;padding:18px 22px;display:flex;flex-direction:column;align-items:center;gap:6px;min-width:130px">
+              <div style="font-size:26px;font-weight:800;color:#fff">N<span style="color:#A78BFA;font-size:15px"> video</span></div>
+              <div style="font-size:11px;color:rgba(255,255,255,0.55)">=</div>
+              <div style="font-size:13px;font-weight:700;color:#EC4899">N toko</div>
+            </div>
+          </div>
+          <div style="text-align:center;font-size:12px;color:rgba(255,255,255,0.55);max-width:560px;margin:0 auto">Setiap video yang kamu boost berjalan seperti toko sendiri — semakin banyak "toko" yang kamu buka, semakin banyak views yang bekerja untukmu.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2.7 MARKETING VIDEO EXPLAINER -->
+    <div data-screen-label="Marketing - Video" style="flex:0 0 100vw;width:100vw;height:100vh;box-sizing:border-box;scroll-snap-align:start;position:relative;overflow-y:auto;overflow-x:hidden;background:linear-gradient(160deg,#1A1425,#2A1F3D);display:flex;align-items:center;justify-content:center;padding:48px 20px">
+      <div style="max-width:800px;margin:0 auto;display:flex;flex-direction:column;gap:20px;align-items:center;text-align:center">
+        <div style="font-size:13px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#C4A9F5">Pelajari Sistemnya</div>
+        <div style="font-size:34px;font-weight:800;letter-spacing:-0.01em;color:#fff">Video: Cara Kerja Social+ Booster</div>
+        <div style="position:relative;border-radius:20px;overflow:hidden;box-shadow:0 20px 50px -20px rgba(0,0,0,0.6);width:100%;max-width:640px">
+          <image-slot id="video-marketing" style="width:100%;aspect-ratio:16/9" shape="rect" placeholder="Drop marketing/booster explainer video"></image-slot>
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none">
+            <div style="width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,0.92);display:flex;align-items:center;justify-content:center">
+              <div style="width:0;height:0;border-top:10px solid transparent;border-bottom:10px solid transparent;border-left:16px solid #6D28D9;margin-left:3px"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3.1 AFFILIATE — SEGMENT OPENER -->
+    <div data-screen-label="Affiliate - Opener" style="flex:0 0 100vw;width:100vw;height:100vh;box-sizing:border-box;scroll-snap-align:start;position:relative;overflow:hidden;background:linear-gradient(150deg,#5B21B6 0%,#9333EA 55%,#DB2777 100%);display:flex;align-items:center;justify-content:center;padding:48px">
+      <div style="position:absolute;top:-140px;left:-80px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,0.15),transparent 70%)"></div>
+      <div style="position:absolute;top:28px;left:32px;display:flex;align-items:center;gap:10px">
+        <div style="font-size:13px;font-weight:800;color:#fff">03</div>
+        <div style="width:24px;height:1px;background:#fff;opacity:0.4"></div>
+        <div style="font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:rgba(255,255,255,0.75)">Sistem Affiliate</div>
+      </div>
+      <div style="position:relative;text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px;padding:0 16px;max-width:720px">
+        <div style="font-size:clamp(30px,7vw,48px);font-weight:800;letter-spacing:-0.02em;color:#fff;line-height:1.15">Naik level, sampai jadi <span style="color:#FBCFE8">Executive Agency Director.</span></div>
+        <div style="font-size:15px;font-weight:600;color:rgba(255,255,255,0.8);max-width:520px">Enam jenjang karier. Semakin tinggi rank, semakin besar reward yang kamu bawa pulang.</div>
+      </div>
+    </div>
+
+    <!-- 3.2 AFFILIATE - RANK STAIR -->
+    <div data-screen-label="Affiliate - Rank Ladder" style="flex:0 0 100vw;width:100vw;height:100vh;box-sizing:border-box;scroll-snap-align:start;background:linear-gradient(150deg,#EDE7FB,#F3EBF8);display:flex;align-items:center;justify-content:center;padding:40px 20px;overflow-y:auto">
+      <div style="max-width:920px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:20px">
+        <div style="text-align:center;display:flex;flex-direction:column;gap:6px">
+          <div style="font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#8B5CF6">Sistem Agency</div>
+          <div style="font-size:clamp(24px,4.5vw,32px);font-weight:800;color:#14101F">Jalur Karier di Agensi <span style="color:#8B5CF6">Social+</span></div>
+        </div>
+        <div style="display:flex;flex-direction:column-reverse;gap:10px">
+          <sc-for list="{{ affiliateRanks }}" as="rank" hint-placeholder-count="6">
+            <div onClick="{{ rank.select }}" style="cursor:pointer;margin-left:{{ rank.indent }};display:flex;align-items:center;gap:14px;opacity:{{ rank.opacity }};transition:opacity 0.25s ease, margin-left 0.25s ease">
+              <div style="flex-shrink:0;width:40px;height:40px;position:relative;animation-delay:{{ rank.convDelay }}">
+                <div class="conv-dot-a" style="position:absolute;top:14px;left:14px;width:9px;height:9px;border-radius:50%;background:{{ rank.dotColor }};border:1.5px solid #fff;animation-delay:{{ rank.convDelay }}"></div>
+                <div class="conv-dot-b" style="position:absolute;top:14px;left:14px;width:9px;height:9px;border-radius:50%;background:{{ rank.dotColor }};border:1.5px solid #fff;animation-delay:{{ rank.convDelay }}"></div>
+                <div class="conv-dot-c" style="position:absolute;top:14px;left:14px;width:9px;height:9px;border-radius:50%;background:{{ rank.dotColor }};border:1.5px solid #fff;animation-delay:{{ rank.convDelay }}"></div>
+                <div class="badge-levelup" style="width:40px;height:40px;border-radius:50%;background:{{ rank.badgeColor }};color:#fff;font-weight:800;font-size:16px;display:flex;align-items:center;justify-content:center;position:relative;animation-delay:{{ rank.convDelay }}">
+                  {{ rank.level }}
+                  <sc-if value="{{ rank.isTop }}" hint-placeholder-val="{{ false }}">
+                    <div style="position:absolute;top:-22px;font-size:18px">👑</div>
+                  </sc-if>
+                </div>
+              </div>
+              <div style="flex:1;background:{{ rank.bg }};border-radius:14px;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px">
+                <div style="display:flex;flex-direction:column;gap:2px">
+                  <div style="font-size:16px;font-weight:800;color:#fff">{{ rank.title }}</div>
+                  <div style="font-size:11.5px;color:rgba(255,255,255,0.85)">{{ rank.requirement }}</div>
+                </div>
+                <div style="text-align:center;flex-shrink:0">
+                  <div style="font-size:19px;font-weight:800;color:#fff">{{ rank.reward }}</div>
+                  <div style="font-size:9.5px;color:rgba(255,255,255,0.8);text-transform:uppercase;letter-spacing:0.05em">Reward</div>
+                </div>
+              </div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+
+<!-- 3.2b AFFILIATE - EARNING EXAMPLE -->
+    <div data-screen-label="Affiliate - Earning Example" style="flex:0 0 100vw;width:100vw;height:100vh;box-sizing:border-box;scroll-snap-align:start;background:linear-gradient(150deg,#EDE7FB,#F3EBF8);display:flex;align-items:center;justify-content:center;padding:40px 20px;overflow-y:auto">
+      <div style="max-width:820px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:18px">
+        <div style="text-align:center;display:flex;flex-direction:column;gap:6px">
+          <div style="font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#8B5CF6">Contoh Ilustrasi</div>
+          <div style="font-size:clamp(22px,4.2vw,30px);font-weight:800;color:#14101F">Dari 1 Member ke <span style="color:#8B5CF6">Professional Creator</span></div>
+          <div style="font-size:12.5px;color:#8A8398;max-width:560px;margin:0 auto">Simulasi sederhana bagaimana penghasilanmu bertumbuh saat kamu aktif dan mulai membangun tim.</div>
+        </div>
+
+        <div style="background:#fff;border:1.5px solid #E4DDF5;border-radius:16px;padding:16px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+          <div style="width:32px;height:32px;border-radius:50%;background:#8B5CF6;color:#fff;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0">1</div>
+          <div style="flex:1 1 240px">
+            <div style="font-size:13.5px;font-weight:800;color:#14101F">Kamu mengajak 1 member aktif beli paket Sprint Rp300.000</div>
+            <div style="font-size:11.5px;color:#5B5566;line-height:1.5">Sebagai member aktif kamu memenuhi syarat rank <b style="color:#7C3AED">Rising Creator (5%)</b> dan menerima 5% dari nilai paket setiap bulan aktif — bulan ke-2 dihitung dari nilai perpanjangan 20%.</div>
+          </div>
+          <div style="text-align:center;flex-shrink:0;background:#F5F1FC;border-radius:12px;padding:8px 14px;display:flex;flex-direction:column;gap:2px">
+            <div style="font-size:10px;color:#5B5566">Bulan 1: 5% × Rp300.000 = <b style="color:#14101F">Rp15.000</b></div>
+            <div style="font-size:10px;color:#5B5566">Bulan 2: 5% × Rp60.000 = <b style="color:#14101F">Rp3.000</b></div>
+            <div style="font-size:16px;font-weight:800;color:#7C3AED">Rp18.000</div>
+          </div>
+        </div>
+
+        <div style="display:flex;justify-content:center;font-size:16px;color:#C9B7F0">↓</div>
+
+        <div style="background:#fff;border:1.5px solid #E4DDF5;border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:16px">
+          <div style="display:flex;align-items:center;gap:12px">
+            <div style="width:32px;height:32px;border-radius:50%;background:#6D28D9;color:#fff;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0">2</div>
+            <div>
+              <div style="font-size:13.5px;font-weight:800;color:#14101F">Kamu mengajak 3 member aktif</div>
+              <div style="font-size:11.5px;color:#5B5566">Masing-masing juga bergabung dengan paket Sprint Rp300.000</div>
+            </div>
+          </div>
+
+          <div style="display:flex;flex-direction:column;align-items:center;gap:0">
+            <div style="width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#6D28D9,#8B5CF6);color:#fff;font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center;text-align:center">Kamu</div>
+            <div style="width:2px;height:16px;background:#DDD3F5"></div>
+            <div style="display:flex;gap:32px;padding-top:16px;border-top:2px solid #DDD3F5;width:fit-content">
+              <div style="display:flex;flex-direction:column;align-items:center;gap:6px;position:relative">
+                <div style="position:absolute;top:-16px;left:50%;transform:translateX(-50%);width:2px;height:16px;background:#DDD3F5"></div>
+                <div style="width:44px;height:44px;border-radius:50%;background:#A78BFA;color:#fff;font-weight:800;font-size:11px;display:flex;align-items:center;justify-content:center">M1</div>
+                <div style="font-size:9.5px;color:#5B5566;text-align:center;line-height:1.3">Member Aktif<br/>Rp300.000</div>
+              </div>
+              <div style="display:flex;flex-direction:column;align-items:center;gap:6px;position:relative">
+                <div style="position:absolute;top:-16px;left:50%;transform:translateX(-50%);width:2px;height:16px;background:#DDD3F5"></div>
+                <div style="width:44px;height:44px;border-radius:50%;background:#A78BFA;color:#fff;font-weight:800;font-size:11px;display:flex;align-items:center;justify-content:center">M2</div>
+                <div style="font-size:9.5px;color:#5B5566;text-align:center;line-height:1.3">Member Aktif<br/>Rp300.000</div>
+              </div>
+              <div style="display:flex;flex-direction:column;align-items:center;gap:6px;position:relative">
+                <div style="position:absolute;top:-16px;left:50%;transform:translateX(-50%);width:2px;height:16px;background:#DDD3F5"></div>
+                <div style="width:44px;height:44px;border-radius:50%;background:#A78BFA;color:#fff;font-weight:800;font-size:11px;display:flex;align-items:center;justify-content:center">M3</div>
+                <div style="font-size:9.5px;color:#5B5566;text-align:center;line-height:1.3">Member Aktif<br/>Rp300.000</div>
+              </div>
+            </div>
+          </div>
+
+          <div style="background:linear-gradient(135deg,#6D28D9,#8B5CF6);border-radius:14px;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;color:#fff">
+            <div>
+              <div style="font-size:13px;font-weight:800">Naik rank ke Professional Creator (10%)</div>
+              <div style="font-size:11px;color:rgba(255,255,255,0.85)">Bulan 1: 10% × (Rp300.000×3) = Rp90.000</div>
+              <div style="font-size:11px;color:rgba(255,255,255,0.85)">Bulan 2: 10% × (Rp60.000×3) = Rp18.000</div>
+            </div>
+            <div style="font-size:20px;font-weight:800">Rp108.000</div>
+          </div>
+        </div>
+
+        <div style="text-align:center;display:flex;flex-direction:column;gap:2px">
+          <div style="font-size:13px;font-weight:700;color:#14101F">Total 2 bulan: Rp18.000 (reward sendiri) + Rp108.000 (override tim) = <span style="color:#7C3AED;font-size:15px;font-weight:800">Rp126.000</span></div>
+          <div style="font-size:10px;color:#8A8398">Ilustrasi disederhanakan — hasil nyata mengikuti performa tim &amp; ketentuan yang berlaku.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3.3 AFFILIATE - COMMISSION FLOW -->
+    <div data-screen-label="Affiliate - Commission Flow" style="flex:0 0 100vw;width:100vw;height:100vh;box-sizing:border-box;scroll-snap-align:start;background:linear-gradient(150deg,#EDE7FB,#F3EBF8);display:flex;align-items:center;justify-content:center;padding:40px 20px;overflow-y:auto">
+      <div style="max-width:920px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:22px">
+        <div style="text-align:center;display:flex;flex-direction:column;gap:6px">
+          <div style="font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#8B5CF6">Contoh Ilustrasi</div>
+          <div style="font-size:clamp(24px,4.5vw,32px);font-weight:800;color:#14101F">Bagaimana Komisi Mengalir</div>
+          <div style="font-size:13px;color:#8A8398">Ilustrasi satu transaksi Rp1.000.000 dibagi menurut rank pengelola tim</div>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center">
+          <sc-for list="{{ commissionSteps }}" as="c" hint-placeholder-count="5">
+            <div style="flex:1 1 150px;max-width:180px;background:#fff;border-radius:16px;padding:16px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;box-shadow:0 8px 20px -14px rgba(91,33,214,0.3)">
+              <div style="font-size:11px;font-weight:700;color:#8A8398">{{ c.title }}</div>
+              <div style="font-size:22px;font-weight:800;color:#7C3AED">{{ c.pct }}</div>
+              <div style="font-size:13px;font-weight:700;color:#14101F">{{ c.amount }}</div>
+            </div>
+          </sc-for>
+        </div>
+        <div style="text-align:center;font-size:12px;color:#8A8398">Nilai ilustratif berdasarkan struktur reward yang berlaku, dapat berubah sesuai kebijakan.</div>
+      </div>
+    </div>
+
+    <!-- 3.4 AFFILIATE VIDEO EXPLAINER -->
+    <div data-screen-label="Affiliate - Video" style="flex:0 0 100vw;width:100vw;height:100vh;box-sizing:border-box;scroll-snap-align:start;position:relative;overflow-y:auto;overflow-x:hidden;background:linear-gradient(160deg,#1A1425,#2A1F3D);display:flex;align-items:center;justify-content:center;padding:48px 20px">
+      <div style="max-width:800px;margin:0 auto;display:flex;flex-direction:column;gap:20px;align-items:center;text-align:center">
+        <div style="font-size:13px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#C4A9F5">Pelajari Sistemnya</div>
+        <div style="font-size:34px;font-weight:800;letter-spacing:-0.01em;color:#fff">Video: Cara Kerja Sistem Affiliate</div>
+        <div style="position:relative;border-radius:20px;overflow:hidden;box-shadow:0 20px 50px -20px rgba(0,0,0,0.6);width:100%;max-width:640px">
+          <image-slot id="video-affiliate" style="width:100%;aspect-ratio:16/9" shape="rect" placeholder="Drop affiliate system video"></image-slot>
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none">
+            <div style="width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,0.92);display:flex;align-items:center;justify-content:center">
+              <div style="width:0;height:0;border-top:10px solid transparent;border-bottom:10px solid transparent;border-left:16px solid #6D28D9;margin-left:3px"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. INCOME CALCULATOR -->
+    <div data-screen-label="Income Calculator" style="flex:0 0 100vw;width:100vw;height:100vh;box-sizing:border-box;scroll-snap-align:start;background:#F5F1FC;display:flex;align-items:center;justify-content:center;padding:40px 20px;overflow-y:auto">
+      <div style="max-width:980px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:20px">
+
+        <div style="background:linear-gradient(135deg,#1E1233,#2B1B4A);border-radius:20px;padding:32px 34px;position:relative;overflow:hidden;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)">
+          <div style="position:absolute;top:0;right:0;width:220px;height:220px;background:linear-gradient(135deg,transparent 50%,rgba(255,255,255,0.06) 50%)"></div>
+          <div style="font-size:30px;font-weight:800;color:#fff;letter-spacing:-0.01em">Simulasi Potensi Pendapatan</div>
+          <div style="font-size:14px;color:#C7BEE0;margin-top:6px">Hitung estimasi pendapatan berdasarkan paket dan strategi yang kamu pilih.</div>
+        </div>
+
+        <sc-if value="{{ showSettings }}" hint-placeholder-val="{{ true }}">
+        <div style="background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 8px 30px -14px rgba(91,33,214,0.18)">
+          <div style="background:#6D28D9;padding:14px 24px">
+            <div style="font-size:13px;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;color:#fff">Masukkan Data Simulasi</div>
+          </div>
+          <div style="padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:16px 24px">
+            <div style="display:flex;flex-direction:column;gap:6px">
+              <label style="font-size:12.5px;font-weight:700;color:#3D3750">Nominal Pembelian Awal</label>
+              <input type="number" min="0" step="50000" value="{{ nominal }}" onInput="{{ onNominalChange }}" style="border:1.5px solid #D8E3F0;background:#EAF0FA;border-radius:9px;padding:11px 13px;font-size:14px;font-weight:700;color:#14101F;width:100%;box-sizing:border-box" />
+            </div>
+            <div style="display:flex;flex-direction:column;gap:6px">
+              <label style="font-size:12.5px;font-weight:700;color:#3D3750">Pilih Paket</label>
+              <select value="{{ activePackage }}" onChange="{{ onPackageChange }}" style="border:1.5px solid #F0DFA8;background:#FDF6DC;border-radius:9px;padding:11px 13px;font-size:14px;font-weight:700;color:#14101F;width:100%;box-sizing:border-box">
+                <sc-for list="{{ packageOptions }}" as="pkg" hint-placeholder-count="3">
+                  <option value="{{ pkg.key }}">{{ pkg.label }}</option>
+                </sc-for>
+              </select>
+            </div>
+
+            <div style="display:flex;flex-direction:column;gap:6px">
+              <label style="font-size:12.5px;font-weight:700;color:#3D3750">Metode Perhitungan</label>
+              <select value="{{ durationMode }}" onChange="{{ onModeChange }}" style="border:1.5px solid #F0DFA8;background:#FDF6DC;border-radius:9px;padding:11px 13px;font-size:14px;font-weight:700;color:#14101F;width:100%;box-sizing:border-box">
+                <sc-for list="{{ modeOptions }}" as="mode" hint-placeholder-count="2">
+                  <option value="{{ mode.key }}">{{ mode.label }}</option>
+                </sc-for>
+              </select>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:6px">
+              <label style="font-size:12.5px;font-weight:700;color:#3D3750">Tanggal Mulai</label>
+              <input type="date" value="{{ startDate }}" onInput="{{ onStartDateChange }}" style="border:1.5px solid #D8E3F0;background:#EAF0FA;border-radius:9px;padding:11px 13px;font-size:13.5px;font-weight:700;color:#14101F;width:100%;box-sizing:border-box" />
+            </div>
+
+            <div style="display:flex;flex-direction:column;gap:6px">
+              <label style="font-size:12.5px;font-weight:700;color:#3D3750">Frekuensi Pembelian Ulang</label>
+              <input type="number" min="0" max="120" step="1" value="{{ freqValue }}" onInput="{{ onFreqChange }}" disabled="{{ freqDisabled }}" style="{{ freqStyle }}" />
+            </div>
+            <div style="display:flex;flex-direction:column;gap:6px">
+              <label style="font-size:12.5px;font-weight:700;color:#3D3750">Hitung Sampai Pencairan Terakhir</label>
+              <input type="number" min="0" max="126" step="1" value="{{ lastValue }}" onInput="{{ onLastChange }}" disabled="{{ lastDisabled }}" style="{{ lastStyle }}" />
+            </div>
+
+            <div style="display:flex;flex-direction:column;gap:6px">
+              <label style="font-size:12.5px;font-weight:700;color:#3D3750">Pembelian Tambahan Bulanan</label>
+              <input type="number" min="0" step="50000" value="{{ monthlyTopup }}" onInput="{{ onTopupChange }}" style="border:1.5px solid #D8E3F0;background:#EAF0FA;border-radius:9px;padding:11px 13px;font-size:14px;font-weight:700;color:#14101F;width:100%;box-sizing:border-box" />
+            </div>
+            <div style="display:flex;flex-direction:column;gap:6px">
+              <label style="font-size:12.5px;font-weight:700;color:#3D3750">Durasi Pembelian Tambahan</label>
+              <input type="number" min="0" max="120" step="1" value="{{ topupDuration }}" onInput="{{ onTopupDurationChange }}" style="border:1.5px solid #D8E3F0;background:#EAF0FA;border-radius:9px;padding:11px 13px;font-size:14px;font-weight:700;color:#14101F;width:100%;box-sizing:border-box" />
+            </div>
+
+            <div style="display:flex;flex-direction:column;gap:6px">
+              <label style="font-size:12.5px;font-weight:700;color:#3D3750">Penarikan Bulanan</label>
+              <input type="number" min="0" step="50000" value="{{ withdrawal }}" onInput="{{ onWithdrawalChange }}" style="border:1.5px solid #D8E3F0;background:#EAF0FA;border-radius:9px;padding:11px 13px;font-size:14px;font-weight:700;color:#14101F;width:100%;box-sizing:border-box" />
+            </div>
+            <div></div>
+
+            <sc-if value="{{ belowMinimum }}" hint-placeholder-val="{{ false }}">
+              <div style="grid-column:1 / -1;background:#FEF2F2;border:1px solid #FCA5A5;color:#B91C1C;font-size:11.5px;font-weight:700;border-radius:10px;padding:8px 12px">Pembelian awal belum memenuhi syarat minimum Rp300.000 — belum diproses sebagai modal.</div>
+            </sc-if>
+
+            <div style="grid-column:1 / -1;display:flex;justify-content:flex-end;margin-top:6px">
+              <div onClick="{{ goToResults }}" style="cursor:pointer;background:#14101F;color:#fff;font-size:13.5px;font-weight:700;padding:12px 26px;border-radius:10px">Mulai Simulasi</div>
+            </div>
+          </div>
+        </div>
+        </sc-if>
+
+        <sc-if value="{{ showResults }}" hint-placeholder-val="{{ false }}">
+        <div style="display:flex;flex-direction:column;gap:20px">
+        <div style="display:flex;justify-content:flex-start">
+          <div onClick="{{ goToSettings }}" style="cursor:pointer;display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:#6D28D9;background:#F5F1FC;border:1px solid #E4DDF5;border-radius:10px;padding:9px 16px">← Ubah Data Simulasi</div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px">
+          <div style="background:#fff;border-radius:14px;padding:16px 18px;box-shadow:0 8px 30px -14px rgba(91,33,214,0.18)">
+            <div style="font-size:11.5px;font-weight:700;color:#8A8398">Estimasi Pendapatan</div>
+            <div style="font-size:19px;font-weight:800;color:#6D28D9;margin-top:4px">{{ totalOutFormatted }}</div>
+          </div>
+          <div style="background:#fff;border-radius:14px;padding:16px 18px;box-shadow:0 8px 30px -14px rgba(91,33,214,0.18)">
+            <div style="font-size:11.5px;font-weight:700;color:#8A8398">Persentase Keuntungan</div>
+            <div style="font-size:19px;font-weight:800;color:#14101F;margin-top:4px">{{ incomeMultipleFormatted }}</div>
+          </div>
+          <div style="background:#fff;border-radius:14px;padding:16px 18px;box-shadow:0 8px 30px -14px rgba(91,33,214,0.18)">
+            <div style="font-size:11.5px;font-weight:700;color:#8A8398">Total Nilai Pembelian</div>
+            <div style="font-size:19px;font-weight:800;color:#14101F;margin-top:4px">{{ totalInFormatted }}</div>
+          </div>
+          <div style="background:#fff;border-radius:14px;padding:16px 18px;box-shadow:0 8px 30px -14px rgba(91,33,214,0.18)">
+            <div style="font-size:11.5px;font-weight:700;color:#8A8398">Status Simulasi</div>
+            <div style="font-size:15.5px;font-weight:800;color:#14101F;margin-top:4px">{{ statusLabel }}</div>
+          </div>
+        </div>
+
+        <div style="background:#fff;border-radius:14px;padding:20px 24px;box-shadow:0 8px 30px -14px rgba(91,33,214,0.18);display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px 24px">
+          <div style="display:flex;flex-direction:column;gap:2px">
+            <div style="font-size:11px;color:#8A8398">Pilih Paket</div>
+            <div style="font-size:14px;font-weight:700;color:#14101F">{{ activePackageShort }}</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:2px">
+            <div style="font-size:11px;color:#8A8398">Frekuensi Pembelian Ulang</div>
+            <div style="font-size:14px;font-weight:700;color:#14101F">{{ freqValue }}</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:2px">
+            <div style="font-size:11px;color:#8A8398">Hitung Sampai Pencairan Terakhir</div>
+            <div style="font-size:14px;font-weight:700;color:#14101F">{{ lastValue }}</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:2px">
+            <div style="font-size:11px;color:#8A8398">Tanggal Mulai Pencairan</div>
+            <div style="font-size:14px;font-weight:700;color:#14101F">{{ firstCashoutDate }}</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:2px">
+            <div style="font-size:11px;color:#8A8398">Tanggal Pencairan Terakhir</div>
+            <div style="font-size:14px;font-weight:700;color:#14101F">{{ lastCashoutDate }}</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:2px">
+            <div style="font-size:11px;color:#8A8398">Total Nilai Pembelian Tambahan</div>
+            <div style="font-size:14px;font-weight:700;color:#14101F">{{ totalAdditionalFormatted }}</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:2px">
+            <div style="font-size:11px;color:#8A8398">Total Beli Ulang Diproses</div>
+            <div style="font-size:14px;font-weight:700;color:#14101F">{{ totalProcessedFormatted }}</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:2px">
+            <div style="font-size:11px;color:#8A8398">Total Pajak 6%</div>
+            <div style="font-size:14px;font-weight:700;color:#14101F">{{ totalTaxFormatted }}</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:2px">
+            <div style="font-size:11px;color:#8A8398">Estimasi Keuntungan Bersih</div>
+            <div style="font-size:14px;font-weight:700;color:#16A34A">{{ netProfitFormatted }}</div>
+          </div>
+        </div>
+
+        <div style="background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 8px 30px -14px rgba(91,33,214,0.18)">
+          <div style="overflow:auto;max-height:280px">
+            <div style="display:grid;grid-template-columns:70px 110px repeat(4,minmax(130px,1fr)) minmax(150px,1fr) minmax(150px,1fr);gap:0;min-width:1060px">
+              <sc-for list="{{ tableHead }}" as="h" hint-placeholder-count="8">
+                <div style="{{ h.style }}">{{ h.label }}</div>
+              </sc-for>
+              <sc-for list="{{ tableCells }}" as="c" hint-placeholder-count="24">
+                <div style="{{ c.style }}">{{ c.value }}</div>
+              </sc-for>
+            </div>
+          </div>
+        </div>
+        </div>
+        </sc-if>
+      </div>
+    </div>
+
+    <!-- 5. AMBASSADORS -->
+    <div data-screen-label="The Faces of Social+" style="flex:0 0 100vw;width:100vw;height:100vh;box-sizing:border-box;scroll-snap-align:start;background:linear-gradient(160deg,#E4DBF7,#D2C4EE 55%,#DCCDEF);position:relative;overflow-y:auto;overflow-x:hidden;display:flex;align-items:center;justify-content:center;padding:70px 20px 24px">
+      <div style="max-width:1160px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:14px;position:relative">
+        <div style="text-align:center;display:flex;flex-direction:column;gap:6px;align-items:center">
+          <div style="font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#7C3AED">The Faces of Social+</div>
+          <div style="font-size:28px;font-weight:800;letter-spacing:-0.01em;background:linear-gradient(120deg,#7C3AED,#C026D3);-webkit-background-clip:text;background-clip:text;color:transparent">Meet Our Official Ambassadors</div>
+        </div>
+
+        <div style="display:flex;gap:40px;justify-content:center;align-items:center">
+          <div style="display:flex;flex-direction:column;align-items:center;gap:8px">
+            <image-slot id="{{ topLeaders.0.slotId }}" src="{{ topLeaders.0.src }}" style="width:112px;height:112px" shape="circle" fit="cover" placeholder="Photo"></image-slot>
+            <div style="background:linear-gradient(135deg,rgba(255,255,255,0.9),rgba(255,255,255,0.6));border:1px solid rgba(255,255,255,0.9);box-shadow:0 4px 14px rgba(124,58,237,0.15);padding:6px 20px;border-radius:100px;text-align:center">
+              <div style="font-size:14px;font-weight:800;background:linear-gradient(120deg,#7C3AED,#C026D3);-webkit-background-clip:text;background-clip:text;color:transparent">{{ topLeaders.0.name }}</div>
+              <div style="font-size:9.5px;font-weight:700;letter-spacing:0.04em;text-transform:uppercase;color:#3D3750">{{ topLeaders.0.title }}</div>
+            </div>
+          </div>
+          <div style="display:flex;flex-direction:column;align-items:center;gap:4px;padding-bottom:28px">
+            <div style="width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,#fff,#EFE9FB);border:1px solid rgba(124,58,237,0.35);display:flex;align-items:center;justify-content:center;font-size:20px;transform:rotate(45deg)">
+              <span style="transform:rotate(-45deg)">👑</span>
+            </div>
+            <div style="font-size:10px;font-weight:800;letter-spacing:0.04em;text-transform:uppercase;color:#7C3AED;text-align:center;line-height:1.2">Top<br/>Leaders</div>
+          </div>
+          <div style="display:flex;flex-direction:column;align-items:center;gap:8px">
+            <image-slot id="{{ topLeaders.1.slotId }}" src="{{ topLeaders.1.src }}" style="width:112px;height:112px" shape="circle" fit="cover" placeholder="Photo"></image-slot>
+            <div style="background:linear-gradient(135deg,rgba(255,255,255,0.9),rgba(255,255,255,0.6));border:1px solid rgba(255,255,255,0.9);box-shadow:0 4px 14px rgba(124,58,237,0.15);padding:6px 20px;border-radius:100px;text-align:center">
+              <div style="font-size:14px;font-weight:800;background:linear-gradient(120deg,#7C3AED,#C026D3);-webkit-background-clip:text;background-clip:text;color:transparent">{{ topLeaders.1.name }}</div>
+              <div style="font-size:9.5px;font-weight:700;letter-spacing:0.04em;text-transform:uppercase;color:#3D3750">{{ topLeaders.1.title }}</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(70px,1fr));gap:9px">
+          <sc-for list="{{ areaAmbassadors }}" as="rep" hint-placeholder-count="16">
+            <div style="background:rgba(255,255,255,0.55);border:1px solid rgba(255,255,255,0.85);border-radius:12px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;box-shadow:0 3px 10px rgba(124,58,237,0.08)">
+              <image-slot id="{{ rep.slotId }}" src="{{ rep.src }}" style="width:50px;height:50px" shape="circle" fit="cover" placeholder="Photo"></image-slot>
+              <div style="display:flex;flex-direction:column;gap:1px">
+                <div style="font-size:10px;font-weight:700;color:#5B21B6">{{ rep.name }}</div>
+                <div style="font-size:8.5px;color:#3D3750">{{ rep.area }}</div>
+              </div>
+            </div>
+          </sc-for>
+        </div>
+
+        <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+          <sc-for list="{{ pillars }}" as="pillar" hint-placeholder-count="3">
+            <div style="display:flex;align-items:center;gap:8px;background:#6D28D9;padding:9px 18px;border-radius:100px;font-size:12.5px;font-weight:700;color:#fff;box-shadow:0 4px 12px rgba(109,40,217,0.3)">{{ pillar }}</div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6. CREATORS -->
+    <div data-screen-label="Our Content Creators" style="flex:0 0 100vw;width:100vw;height:100vh;box-sizing:border-box;scroll-snap-align:start;background:#F5F1FC;display:flex;align-items:center;justify-content:center;padding:96px 20px 48px;overflow-y:auto">
+      <div style="max-width:1140px;margin:0 auto;display:flex;flex-direction:column;gap:36px;width:100%">
+        <div style="text-align:center;display:flex;flex-direction:column;gap:12px;align-items:center">
+          <div style="font-size:13px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#8B5CF6">Our Talent</div>
+          <div style="font-size:clamp(24px,6vw,34px);font-weight:800;letter-spacing:-0.01em">Our Content Creators</div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:14px">
+          <sc-for list="{{ creators }}" as="creator" hint-placeholder-count="10">
+            <div style="background:#fff;border-radius:14px;padding:14px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center">
+              <image-slot id="{{ creator.slotId }}" style="width:64px;height:64px" shape="circle" placeholder="Photo"></image-slot>
+              <div style="font-size:13px;font-weight:700;line-height:1.2">{{ creator.name }}</div>
+              <a href="{{ creator.link }}" target="_blank" style="display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;color:#fff;background:linear-gradient(135deg,#6D28D9,#EC4899);padding:6px 10px;border-radius:100px">@{{ creator.handle }}</a>
+              <div onClick="{{ creator.toggle }}" style="cursor:pointer;font-size:10.5px;font-weight:700;color:#6D28D9;border:1.5px solid #E4DDF5;padding:5px 10px;border-radius:100px;width:100%">{{ creator.toggleLabel }}</div>
+              <sc-if value="{{ creator.expanded }}" hint-placeholder-val="{{ false }}">
+                <div style="display:flex;flex-direction:column;gap:5px;width:100%">
+                  <sc-for list="{{ creator.reels }}" as="reelUrl" hint-placeholder-count="1">
+                    <a href="{{ reelUrl }}" target="_blank" style="display:flex;align-items:center;gap:5px;background:#14101F;color:#fff;font-size:10px;font-weight:600;padding:6px 8px;border-radius:7px">▶ Watch content</a>
+                  </sc-for>
+                </div>
+              </sc-if>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7. NEWS -->
+    <div data-screen-label="News Article" style="flex:0 0 100vw;width:100vw;height:100vh;box-sizing:border-box;scroll-snap-align:start;background:#fff;display:flex;align-items:center;justify-content:center;padding:96px 20px 48px;overflow-y:auto">
+      <div style="max-width:1100px;margin:0 auto;display:flex;flex-direction:column;gap:32px">
+        <div style="text-align:center;display:flex;flex-direction:column;gap:12px;align-items:center">
+          <div style="font-size:13px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#8B5CF6">Stay Updated</div>
+          <div style="font-size:34px;font-weight:800;letter-spacing:-0.01em">News Article</div>
+          <div style="font-size:16px;color:#5B5566;max-width:560px">Berita terbaru seputar Soplé di Indonesia.</div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px">
+          <sc-for list="{{ newsSlots }}" as="slot" hint-placeholder-count="7">
+            <a href="{{ slot.link }}" target="_blank" style="background:#F5F1FC;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;color:#14101F">
+              <image-slot id="{{ slot.id }}" src="{{ slot.img }}" style="width:100%;aspect-ratio:16/10" shape="rect" fit="cover" placeholder="Article image"></image-slot>
+              <div style="padding:14px;display:flex;flex-direction:column;gap:6px">
+                <div style="font-size:11px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#8B5CF6">{{ slot.outlet }}</div>
+                <div style="font-size:13px;font-weight:700;line-height:1.35">{{ slot.title }}</div>
+                <div style="font-size:11px;color:#8A8398">{{ slot.date }}</div>
+              </div>
+            </a>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+
+    <!-- 8. WHY SOPLE -->
+    <div data-screen-label="Why Soplé" style="flex:0 0 100vw;width:100vw;height:100vh;box-sizing:border-box;scroll-snap-align:start;background:linear-gradient(180deg,#EFE9FB,#F7F3FE);display:flex;align-items:center;justify-content:center;padding:96px 20px 48px;overflow-y:auto">
+      <div style="max-width:1000px;margin:0 auto;display:flex;flex-direction:column;gap:32px">
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <div style="font-size:30px;font-weight:800;letter-spacing:-0.01em">Mengapa <span style="color:#EC4899">Soplé</span> Menjadi Peluang Baru?</div>
+          <div style="font-size:15px;line-height:1.7;color:#3D3750;max-width:760px">Soplé adalah platform social commerce yang memberikan peluang lebih besar bagi creator untuk bertumbuh melalui konten dan aktivitas digital. Social+ hadir sebagai mitra resmi untuk mendukung pengembangan ekosistem tersebut.</div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:16px">
+          <div style="font-size:14px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:#7C3AED;text-align:center">Keunggulan Soplé</div>
+          <div style="display:flex;gap:18px;flex-wrap:wrap">
+            <div style="flex:1 1 220px;display:flex;flex-direction:column;gap:12px">
+              <div style="background:#14101F;color:#fff;font-weight:700;font-size:14px;text-align:center;border-radius:12px;padding:14px;line-height:1.3">Fase Awal, Peluang Lebih Besar</div>
+              <div style="border:1.5px solid #C77DD4;border-radius:12px;padding:14px;font-size:13px;line-height:1.6;color:#3D3750">Platform yang sedang berkembang memberikan ruang lebih luas bagi creator untuk membangun audiens sejak awal.</div>
+            </div>
+            <div style="flex:1 1 220px;display:flex;flex-direction:column;gap:12px">
+              <div style="background:#14101F;color:#fff;font-weight:700;font-size:14px;text-align:center;border-radius:12px;padding:14px;line-height:1.3">Didukung Mitra Resmi</div>
+              <div style="border:1.5px solid #C77DD4;border-radius:12px;padding:14px;font-size:13px;line-height:1.6;color:#3D3750">Social+ mendampingi pertumbuhan creator melalui kolaborasi resmi dengan ekosistem Soplé.</div>
+            </div>
+            <div style="flex:1 1 220px;display:flex;flex-direction:column;gap:12px">
+              <div style="background:#14101F;color:#fff;font-weight:700;font-size:14px;text-align:center;border-radius:12px;padding:14px;line-height:1.3">Program Reward yang Kompetitif</div>
+              <div style="border:1.5px solid #C77DD4;border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px;font-size:13px;line-height:1.6;color:#3D3750">
+                <div>Sistem insentif dirancang agar creator memiliki kesempatan memperoleh manfaat dari pertumbuhan traffic.</div>
+                <div style="background:linear-gradient(135deg,#8B5CF6,#EC4899);border-radius:10px;padding:10px 14px;color:#fff">
+                  <div style="font-size:18px;font-weight:800">Rp15.000</div>
+                  <div style="font-size:11px;font-weight:600">per 1.000 views</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = {
+    views: 50000,
+    nominal: 3000000,
+    monthlyTopup: 0,
+    topupDuration: 0,
+    withdrawal: 0,
+    months: 6,
+    durationMode: 'repurchase',
+    lastCashout: 8,
+    startDate: new Date().toISOString().slice(0, 10),
+    activePackage: 'sprint',
+    calcStep: 'settings',
+    expanded: {},
+    showIntro: true,
+    introFading: false,
+    navVisible: true,
+    activeHowStep: 0,
+    activeRankLevel: 5
+  };
+
+  segments = [[0,5],[6,12],[13,17],[18,18],[19,19],[20,20],[21,21],[22,22]];
+
+  componentDidMount() {
+    this._navCheckInterval = setInterval(() => {
+      if (this.trackEl && !this._trackListenerAttached) {
+        this._trackListenerAttached = true;
+        this.trackEl.addEventListener('scroll', () => {
+          this.scheduleHideNav();
+          const idx = Math.round(this.trackEl.scrollLeft / window.innerWidth);
+          if (idx !== this.currentIndex) this.currentIndex = idx;
+        });
+      }
+    }, 300);
+  }
+
+  segmentFor(idx) {
+    return this.segments.find(s => idx >= s[0] && idx <= s[1]) || [idx, idx];
+  }
+
+  componentWillUnmount() {
+    clearInterval(this._navCheckInterval);
+    clearTimeout(this.hideTimer);
+  }
+
+  showNav() {
+    clearTimeout(this.hideTimer);
+    if (!this.state.navVisible) this.setState({ navVisible: true });
+  }
+
+  scheduleHideNav() {
+    clearTimeout(this.hideTimer);
+    this.hideTimer = setTimeout(() => this.setState({ navVisible: false }), 1100);
+  }
+
+  toggleExpand(id) {
+    this.setState(s => ({ expanded: { ...s.expanded, [id]: !s.expanded[id] } }));
+  }
+
+  formatRupiah(n) {
+    return 'Rp' + Math.round(n).toLocaleString('id-ID');
+  }
+
+  res(id, fallback) {
+    return (typeof window !== 'undefined' && window.__resources && window.__resources[id]) || fallback;
+  }
+
+  // Real engine, ported from README_SIMULATOR_FORMULA.md (source: jooweoi/simulasi-potensi-pendapatan-leader-tax simulator.py).
+  MIN_PURCHASE = 300000;
+  TAX_RATE = 0.06;
+  TAX_MULT = 1.06;
+
+  packages = {
+    sprint: { label: 'Sprint (30+30)', factors: { 1: 1.0, 2: 0.2 }, cycleMonths: 2, desc: 'Bulan +1 = 100%, Bulan +2 = 20%. Total 120% dari nilai diproses.' },
+    growth: { label: 'Growth (60+60)', factors: { 1: 0.5, 2: 0.5, 3: 0.25, 4: 0.25 }, cycleMonths: 4, desc: 'Bulan +1..+2 = 50%, Bulan +3..+4 = 25%. Total 150%.' },
+    scale: { label: 'Scale (90+90)', factors: { 1: 1/3, 2: 1/3, 3: 1/3, 4: 1/3, 5: 1/3, 6: 1/3 }, cycleMonths: 6, desc: 'Bulan +1..+6 = 1/3. Total 200%.' }
+  };
+
+  floorTo1000(n) { return Math.floor(n / 1000) * 1000; }
+
+  dateAtMonth(m) {
+    const base = new Date(this.state.startDate + 'T00:00:00');
+    if (isNaN(base.getTime())) return '—';
+    const d = new Date(base.getTime() + m * 30 * 86400000);
+    return d.toISOString().slice(0, 10);
+  }
+
+  durations() {
+    const pkg = this.packages[this.state.activePackage];
+    if (this.state.durationMode === 'cashout') {
+      const lastCashoutMonth = Math.max(pkg.cycleMonths, this.state.lastCashout);
+      return { repurchaseDuration: Math.max(0, lastCashoutMonth - pkg.cycleMonths), lastCashoutMonth };
+    }
+    const repurchaseDuration = this.state.months;
+    return { repurchaseDuration, lastCashoutMonth: repurchaseDuration + pkg.cycleMonths };
+  }
+
+  runSimulator() {
+    const pkg = this.packages[this.state.activePackage];
+    const { repurchaseDuration, lastCashoutMonth } = this.durations();
+    const nominal = this.state.nominal;
+    const topup = this.state.monthlyTopup;
+    const topupDuration = this.state.topupDuration;
+    const requestedWithdrawal = this.state.withdrawal;
+    const belowMinimum = nominal < this.MIN_PURCHASE;
+
+    const processed = { 0: belowMinimum ? 0 : nominal };
+    let remainingPool = 0;
+    let deferredTax = 0;
+    let taxPaid = 0;
+    let totalIncome = 0;
+    let totalAdditionalPurchase = 0;
+    let totalWithdrawal = 0;
+    let totalProcessedRepurchase = processed[0];
+
+    const rows = [{ month: 0, income: 0, withdrawal: 0, additional: 0, repurchase: processed[0], cashout: 0, cumulative: 0 }];
+
+    for (let m = 1; m <= lastCashoutMonth; m++) {
+      let income = 0;
+      for (const [i, factor] of Object.entries(pkg.factors)) {
+        const src = processed[m - Number(i)];
+        if (src) income += src * factor;
+      }
+      const withdrawal = Math.min(Math.max(0, requestedWithdrawal), income);
+      totalWithdrawal += withdrawal;
+      const additionalPurchase = (!belowMinimum && m >= 1 && m <= topupDuration && m <= repurchaseDuration) ? topup : 0;
+      totalAdditionalPurchase += additionalPurchase;
+
+      let pool = remainingPool + income + additionalPurchase - withdrawal;
+
+      if (deferredTax > 0 && pool >= deferredTax) {
+        pool -= deferredTax;
+        taxPaid += deferredTax;
+        deferredTax = 0;
+      }
+
+      let newRemainingPool;
+      let repurchase = 0;
+      if (m <= repurchaseDuration && pool >= this.MIN_PURCHASE) {
+        if (pool >= this.MIN_PURCHASE * this.TAX_MULT) {
+          repurchase = this.floorTo1000(pool / this.TAX_MULT);
+          const tax = repurchase * this.TAX_RATE;
+          newRemainingPool = pool - repurchase * this.TAX_MULT;
+          taxPaid += tax;
+        } else {
+          repurchase = this.floorTo1000(pool);
+          newRemainingPool = pool - repurchase;
+          deferredTax += repurchase * this.TAX_RATE;
+        }
+        processed[m] = repurchase;
+        totalProcessedRepurchase += repurchase;
+      } else {
+        newRemainingPool = (m <= repurchaseDuration) ? pool : 0;
+      }
+
+      const cashout = (m > repurchaseDuration) ? pool : 0;
+      totalIncome += cashout;
+      remainingPool = newRemainingPool;
+      rows.push({ month: m, income, withdrawal, additional: additionalPurchase, repurchase, cashout, cumulative: totalIncome });
+    }
+
+    const totalPurchaseValue = (nominal + totalAdditionalPurchase) * this.TAX_MULT;
+    const totalTax = (nominal + totalAdditionalPurchase) * this.TAX_RATE;
+    const incomeMultiple = totalPurchaseValue > 0 ? totalIncome / totalPurchaseValue : 0;
+
+    return { belowMinimum, repurchaseDuration, lastCashoutMonth, rows, totalIncome, totalWithdrawal, totalAdditionalPurchase, totalProcessedRepurchase, totalPurchaseValue, totalTax, incomeMultiple };
+  }
+
+  amount(n) {
+    if (!n) return '';
+    return n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+
+  headCell(label) {
+    return { label, style: 'position:sticky;top:0;background:#241A3D;padding:11px 12px;font-size:11px;font-weight:700;color:#fff;text-align:left;white-space:nowrap;z-index:1' };
+  }
+
+  bodyCell(value, i, strong) {
+    return { value, style: `padding:9px 12px;font-size:11.5px;font-weight:${strong ? 600 : 500};color:${strong ? '#14101F' : '#3D3750'};text-align:left;background:${i % 2 ? '#F7F4FD' : '#fff'};white-space:nowrap` };
+  }
+
+  calcVals() {
+    const pkg = this.packages[this.state.activePackage];
+    const r = this.runSimulator();
+
+    const packageOptions = Object.keys(this.packages).map(key => ({
+      key,
+      label: this.packages[key].label,
+      select: () => this.setState({ activePackage: key }),
+      style: `flex:1;text-align:center;padding:9px 8px;border-radius:10px;font-size:11.5px;font-weight:700;cursor:pointer;${key === this.state.activePackage ? 'background:#6D28D9;color:#fff' : 'background:#F5F1FC;color:#5B5566;border:1px solid #E4DDF5'}`
+    }));
+
+    const tableHead = [
+      this.headCell('Bulan'), this.headCell('Tanggal'), this.headCell('Pendapatan Diterima'),
+      this.headCell('Penarikan Bulanan'), this.headCell('Pembelian Tambahan'),
+      this.headCell('Beli Ulang Diproses'), this.headCell('Estimasi Pendapatan'), this.headCell('Keterangan')
+    ];
+    const tableCells = [];
+    r.rows.forEach((row, i) => {
+      let note = '';
+      if (row.month === 0) note = 'Nominal Pembelian Awal';
+      else if (row.month === r.lastCashoutMonth) note = 'Pencairan Terakhir';
+      else if (row.month === r.repurchaseDuration + 1) note = 'Mulai Pencairan';
+      else if (row.repurchase > 0) note = 'Beli Ulang Diproses';
+      tableCells.push(this.bodyCell(String(row.month), i, true));
+      tableCells.push(this.bodyCell(this.dateAtMonth(row.month), i));
+      tableCells.push(this.bodyCell(this.amount(row.income), i));
+      tableCells.push(this.bodyCell(this.amount(row.withdrawal), i));
+      tableCells.push(this.bodyCell(this.amount(row.additional), i));
+      tableCells.push(this.bodyCell(this.amount(row.repurchase), i));
+      tableCells.push(this.bodyCell(row.cashout > 0 ? this.amount(row.cumulative) : '', i, true));
+      tableCells.push({ value: note, style: `padding:9px 12px;font-size:11.5px;font-weight:600;color:#5B21B6;text-align:left;background:${i % 2 ? '#F7F4FD' : '#fff'};white-space:nowrap` });
+    });
+
+    const s = this.state;
+    const isCashoutMode = s.durationMode === 'cashout';
+    const modeOptions = [
+      { key: 'repurchase', label: 'Frekuensi Pembelian Ulang' },
+      { key: 'cashout', label: 'Hitung Sampai Pencairan Terakhir' }
+    ];
+    const fieldStyle = (active) => active
+      ? 'border:1.5px solid #F9C4D6;background:#FDECF1;border-radius:9px;padding:11px 13px;font-size:14px;font-weight:700;color:#14101F;width:100%;box-sizing:border-box'
+      : 'border:1.5px solid #D8E3F0;background:#EAF0FA;border-radius:9px;padding:11px 13px;font-size:14px;font-weight:700;color:#14101F;width:100%;box-sizing:border-box';
+
+    return {
+      showSettings: s.calcStep !== 'results',
+      showResults: s.calcStep === 'results',
+      goToResults: () => this.setState({ calcStep: 'results' }),
+      goToSettings: () => this.setState({ calcStep: 'settings' }),
+      nominal: this.state.nominal,
+      startDate: s.startDate,
+      monthlyTopup: this.state.monthlyTopup,
+      topupDuration: s.topupDuration,
+      withdrawal: this.state.withdrawal,
+      packageOptions,
+      activePackage: s.activePackage,
+      activePackageDesc: pkg.desc,
+      activePackageShort: pkg.label,
+      modeOptions,
+      durationMode: s.durationMode,
+      freqValue: r.repurchaseDuration,
+      freqDisabled: isCashoutMode,
+      freqStyle: fieldStyle(!isCashoutMode),
+      lastValue: r.lastCashoutMonth,
+      lastDisabled: !isCashoutMode,
+      lastStyle: fieldStyle(isCashoutMode),
+      belowMinimum: r.belowMinimum,
+      statusLabel: r.belowMinimum ? 'Menunggu Modal' : 'Perhitungan Berhasil',
+      totalInFormatted: this.formatRupiah(r.totalPurchaseValue),
+      totalOutFormatted: this.formatRupiah(r.totalIncome),
+      netProfitFormatted: this.formatRupiah(r.totalIncome - r.totalPurchaseValue),
+      totalTaxFormatted: this.formatRupiah(r.totalTax),
+      totalAdditionalFormatted: this.formatRupiah(r.totalAdditionalPurchase),
+      totalProcessedFormatted: this.formatRupiah(r.totalProcessedRepurchase),
+      incomeMultipleFormatted: (r.incomeMultiple * 100).toFixed(2) + '%',
+      firstCashoutDate: this.dateAtMonth(r.repurchaseDuration + 1),
+      lastCashoutDate: this.dateAtMonth(r.lastCashoutMonth),
+      tableHead,
+      tableCells,
+      onNominalChange: (e) => this.setState({ nominal: Number(e.target.value) || 0 }),
+      onStartDateChange: (e) => this.setState({ startDate: e.target.value }),
+      onPackageChange: (e) => this.setState({ activePackage: e.target.value }),
+      onModeChange: (e) => this.setState({ durationMode: e.target.value }),
+      onFreqChange: (e) => this.setState({ months: Math.max(0, Number(e.target.value) || 0) }),
+      onLastChange: (e) => this.setState({ lastCashout: Math.max(0, Number(e.target.value) || 0) }),
+      onTopupChange: (e) => this.setState({ monthlyTopup: Number(e.target.value) || 0 }),
+      onTopupDurationChange: (e) => this.setState({ topupDuration: Number(e.target.value) || 0 }),
+      onWithdrawalChange: (e) => this.setState({ withdrawal: Number(e.target.value) || 0 })
+    };
+  }
+
+  renderVals() {
+    const expandedMap = this.state.expanded;
+    const withToggle = (p) => ({
+      ...p,
+      expanded: !!expandedMap[p.slotId],
+      toggleLabel: expandedMap[p.slotId] ? 'Hide Content' : `View Content (${p.reels.length})`,
+      toggle: () => this.toggleExpand(p.slotId)
+    });
+
+    const topLeaders = [
+      { name: 'Rudy Balon', title: 'Top Leader', slotId: 'leader-rudy', src: this.res('img-leader-rudy', 'final-rudy.png') },
+      { name: 'Nazwa Desie', title: 'Top Leader', slotId: 'leader-nazwa', src: this.res('img-leader-nazwa', 'final-nazwa.png') }
+    ];
+
+    const areaAmbassadors = [
+      { name: 'Ummah Mozza', area: 'Area: Jawa', slotId: 'area-1', src: this.res('img-area-1', 'final-ummah-mozza.png') },
+      { name: 'Juariyanti', area: 'Area: Lampung Timur', slotId: 'area-2', src: this.res('img-area-2', 'final-juariyanti.png') },
+      { name: 'Karmila', area: 'Area: Pandeglang', slotId: 'area-3', src: this.res('img-area-3', 'final-karmila.png') },
+      { name: 'Waty Azarine', area: 'Area: Bandung', slotId: 'area-4', src: this.res('img-area-4', 'final-waty-azarine.png') },
+      { name: 'Tuty', area: 'Area: Depok', slotId: 'area-5', src: this.res('img-area-5', 'final-tuty.png') },
+      { name: 'Sofi', area: 'Area: Lebak Banten', slotId: 'area-6', src: this.res('img-area-6', 'final-sofi.png') },
+      { name: 'Erni Cawai', area: 'Area: Cileungsi Bogor', slotId: 'area-7', src: this.res('img-area-7', 'final-erni-cawai.png') },
+      { name: 'Yeni', area: 'Area: Jawa Timur', slotId: 'area-8', src: this.res('img-area-8', 'final-yeni.png') },
+      { name: 'Stevy', area: 'Area: Bogor', slotId: 'area-9', src: this.res('img-area-9', 'final-stevy.png') },
+      { name: 'Alied', area: 'Area: Jogja', slotId: 'area-10', src: this.res('img-area-10', 'final-alied.png') },
+      { name: 'Hendrich', area: 'Area: Malang', slotId: 'area-11', src: this.res('img-area-11', 'final-hendrich.png') },
+      { name: 'Mican', area: 'Area: Bogor', slotId: 'area-12', src: this.res('img-area-12', 'final-mican.png') },
+      { name: 'Suci', area: 'Area: Bali', slotId: 'area-13', src: this.res('img-area-13', 'final-suci.png') },
+      { name: 'Reza', area: 'Area: Malang', slotId: 'area-14', src: this.res('img-area-14', 'final-reza.png') },
+      { name: 'Ratu Lebah', area: 'Area: Bali', slotId: 'area-15', src: this.res('img-area-15', 'final-ratu-lebah.png') },
+      { name: 'Veronica', area: 'Area: Jakarta', slotId: 'area-16', src: this.res('img-area-16', 'final-veronica.png') }
+    ];
+
+    const pillars = ['Create Content', 'Connect People', 'Grow Together'];
+
+    const creators = [
+      { name: 'Firhand', handle: 'elmasasih', link: 'https://www.instagram.com/elmasasih/', slotId: 'cr-amb-1',
+        reels: ['https://www.instagram.com/reel/Dca3vYqtEuW/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA=='] },
+      { name: 'Kakang Mat', handle: 'hikmatsaputraaaa_', link: 'https://www.instagram.com/hikmatsaputraaaa_/', slotId: 'cr-amb-2',
+        reels: ['https://www.instagram.com/reel/DcaCEAfzn6n/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA=='] },
+      { name: 'Indra', handle: 'indraisme_', link: 'https://www.instagram.com/indraisme_/', slotId: 'cr-amb-3',
+        reels: [
+          'https://www.instagram.com/reel/DbkjzlaR3S2/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==&igsi=MzRlODBiNWFlZA==',
+          'https://www.instagram.com/reel/DbuwhsPRjEA/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==&igsi=MzRlODBiNWFlZA==',
+          'https://www.instagram.com/reel/DcTJYogs8N5/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA=='
+        ] },
+      { name: 'Felielsa', handle: 'fellsaa.a', link: 'https://www.instagram.com/fellsaa.a', slotId: 'cr-1',
+        reels: [
+          'https://www.instagram.com/reel/DcJAfkLy2hy/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==',
+          'https://www.instagram.com/reel/DcToXJ3SSgQ/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==',
+          'https://www.instagram.com/reel/Dcd6wJYyJ93/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA=='
+        ] },
+      { name: 'Putri Mifta', handle: 'putrimiftaaa', link: 'https://www.instagram.com/putrimiftaaa', slotId: 'cr-2',
+        reels: [
+          'https://www.instagram.com/reel/DcJD5sVpw_x/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==',
+          'https://www.instagram.com/reel/DcTfCIKpwLv/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==',
+          'https://www.instagram.com/reel/DcgL6v2JuOP/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA=='
+        ] },
+      { name: 'Ika Vanela', handle: 'ika.vanela', link: 'https://www.instagram.com/ika.vanela', slotId: 'cr-3',
+        reels: [
+          'https://www.instagram.com/reel/DcISmcOTTIU/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==',
+          'https://www.instagram.com/reel/DcSUn8chcZW/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==',
+          'https://www.instagram.com/reel/DcgUHTEzpVs/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA=='
+        ] },
+      { name: 'Rahmanis', handle: 'baddie_blondeee', link: 'https://www.instagram.com/baddie_blondeee/', slotId: 'cr-4',
+        reels: [
+          'https://www.instagram.com/reel/DcJGABnBywn/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==',
+          'https://www.instagram.com/reel/DcTcqkVhe3T/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==',
+          'https://www.instagram.com/reel/DcgxW2EhuR2/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA=='
+        ] },
+      { name: 'Rahayu', handle: 'rahayumhrn_', link: 'https://www.instagram.com/rahayumhrn_', slotId: 'cr-5',
+        reels: ['https://www.instagram.com/reel/DcfwsATt4Xd/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA=='] },
+      { name: 'Wan Salsa', handle: 'wansalsa_mp3', link: 'https://www.instagram.com/wansalsa_mp3', slotId: 'cr-6',
+        reels: ['https://www.instagram.com/reel/DciJULXzv_v/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA=='] },
+      { name: 'Dhiva', handle: 'dhivaaaf', link: 'https://www.instagram.com/dhivaaaf/', slotId: 'cr-7',
+        reels: ['https://www.instagram.com/reel/DciFwtwJDIh/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA=='] }
+    ].map(withToggle);
+
+    const affiliateRanksData = [
+      { level: 6, title: 'Executive Agency Director', requirement: 'Bangun 3 Agency Director + 2% Pool Langganan Global', reward: '30%', pct: 30, bg: 'linear-gradient(135deg,#4C1D95,#6D28D9)', badgeColor: '#3B1878', isTop: true },
+      { level: 5, title: 'Agency Director', requirement: 'Bangun 3 Creator Leader', reward: '25%', pct: 25, bg: 'linear-gradient(135deg,#5B21D6,#7C3AED)', badgeColor: '#4C1D95', isTop: false },
+      { level: 4, title: 'Creator Leader', requirement: 'Temukan 3 Senior Creator', reward: '20%', pct: 20, bg: 'linear-gradient(135deg,#6D28D9,#8B5CF6)', badgeColor: '#5B21D6', isTop: false },
+      { level: 3, title: 'Senior Creator', requirement: 'Kembangkan 3 Professional Creator', reward: '15%', pct: 15, bg: 'linear-gradient(135deg,#7C3AED,#9D6BF0)', badgeColor: '#6D28D9', isTop: false },
+      { level: 2, title: 'Professional Creator', requirement: 'Kembangkan 3 Rising Creator', reward: '10%', pct: 10, bg: 'linear-gradient(135deg,#8B5CF6,#B18CF5)', badgeColor: '#7C3AED', isTop: false },
+      { level: 1, title: 'Rising Creator', requirement: 'Bawa 3 Pengguna Aktif', reward: '5%', pct: 5, bg: 'linear-gradient(135deg,#A78BFA,#C4A6F7)', badgeColor: '#8B5CF6', isTop: false }
+    ];
+
+    const activeRankLevel = this.state.activeRankLevel;
+    const affiliateRanks = affiliateRanksData.map(r => ({
+      ...r,
+      indent: ((r.level - 1) * 7) + '%',
+      opacity: (activeRankLevel == null || r.level === activeRankLevel) ? 1 : 0.5,
+      select: () => this.setState({ activeRankLevel: r.level }),
+      convDelay: ((r.level - 1) * 0.5) + 's',
+      dotColor: r.level === 1 ? '#DDD3F5' : affiliateRanksData.find(x => x.level === r.level - 1).badgeColor
+    }));
+
+    const saleAmount = 1000000;
+    const commissionSteps = affiliateRanksData.slice().reverse().map(r => ({
+      title: r.title,
+      pct: r.pct + '%',
+      amount: this.formatRupiah(saleAmount * (r.pct / 100))
+    }));
+
+    const howStepsData = [
+      { num: 1, label: 'Bergabung bersama Social+', src: this.res('img-how-step-1', 'how-step1.png'), slotId: 'how-step-1', placeholder: 'App: Bergabung' },
+      { num: 2, label: 'Hubungkan Akun Soplé', src: this.res('img-how-step-2', 'how-step2.png'), slotId: 'how-step-2', placeholder: 'App: Hubungkan Akun Soplé' },
+      { num: 3, label: 'Unggah videomu', src: this.res('img-how-step-3', 'how-step3.png'), slotId: 'how-step-3', placeholder: 'App: Unggah video' },
+      { num: 4, label: 'Boost videomu dengan Social+', src: this.res('img-how-step-4', 'how-step4.png'), slotId: 'how-step-4', placeholder: 'App: Boost video' },
+      { num: 5, label: 'Dapatkan traffic & penghasilan dari SOPLE', src: this.res('img-how-step-5', 'how-step5.png'), slotId: 'how-step-5', placeholder: 'Penghasilan' }
+    ];
+    const activeHowStep = this.state.activeHowStep;
+    const howSteps = howStepsData.map((s, i) => {
+      const active = i === activeHowStep;
+      return {
+        ...s,
+        select: () => this.setState({ activeHowStep: i }),
+        scale: active ? 'scale(1.12)' : 'scale(1)',
+        imgStyle: active ? 'width:150px;height:230px' : 'width:88px;height:150px;opacity:0.7',
+        dotColor: active ? '#EC4899' : '#C9B7F0',
+        labelColor: active ? '#14101F' : '#8A8398',
+        isFinal: s.num === 5,
+        notFinal: s.num !== 5
+      };
+    });
+
+    const newsTitle = 'SOPLÉ Siapkan Insentif US$1 Juta untuk Dorong Pertumbuhan Ekonomi Kreator';
+    const newsDate = '12 Agustus 2026';
+    const newsTitle2 = 'Soplé Tunjuk Social Labs Indonesia sebagai Partner Pemasaran Strategis untuk Percepat Pertumbuhan Platform Nasional';
+    const newsDate2 = '29 Januari 2026';
+    const newsSlots = [
+      { id: 'news-1', outlet: 'Tagar', title: newsTitle, date: newsDate, link: 'https://www.tagar.id/sopl-siapkan-insentif-us1-juta-untuk-dorong-pertumbuhan-ekonomi-kreator/', img: this.res('img-news-1', 'pasted-1787988906708-0.png') },
+      { id: 'news-6', outlet: 'Terkini.id', title: newsTitle2, date: newsDate2, link: 'https://terkini.id/read/td-9614/sople-tunjuk-social-labs-indonesia-sebagai-partner-pemasaran-strategis-untuk-percepat-pertumbuhan-platform-nasional' },
+      { id: 'news-2', outlet: 'Terkini.id', title: newsTitle, date: newsDate, link: 'https://terkini.id/read/td-11397/sople-siapkan-insentif-us1-juta-untuk-dorong-pertumbuhan-ekonomi-kreator' },
+      { id: 'news-7', outlet: 'Klik Warta', title: newsTitle2, date: newsDate2, link: 'https://klikwarta.com/sople-tunjuk-social-labs-indonesia-sebagai-partner-pemasaran-strategis-untuk-percepat-pertumbuhan' },
+      { id: 'news-3', outlet: 'Kanal Jogja', title: newsTitle, date: newsDate, link: 'https://kanaljogja.id/sople-siapkan-insentif-us1-juta-untuk-dorong-pertumbuhan-ekonomi-kreator/' },
+      { id: 'news-4', outlet: 'Klik Warta', title: newsTitle, date: newsDate, link: 'https://www.klikwarta.com/sople-siapkan-insentif-us1-juta-untuk-dorong-pertumbuhan-ekonomi-kreator' },
+      { id: 'news-5', outlet: 'Pewarta', title: newsTitle, date: newsDate, link: 'https://www.pewarta.co.id/2026/08/sople-siapkan-insentif-us1-juta-untuk-dorong-pertumbuhan-ekonomi-kreator.html' }
+    ];
+
+    return {
+      affiliateRanks,
+      commissionSteps,
+      howSteps,
+      topLeaders,
+      areaAmbassadors,
+      pillars,
+      resAboutAppMockup: this.res('img-about-app-mockup', 'pasted-1787987387299-0.png'),
+      creators,
+      newsSlots,
+      views: this.state.views,
+      viewsFormatted: Number(this.state.views).toLocaleString('id-ID') + ' views',
+      earningsFormatted: this.formatRupiah((this.state.views / 1000) * 15000),
+      onViewsChange: (e) => this.setState({ views: Number(e.target.value) }),
+      ...this.calcVals(),
+      trackRef: (el) => { this.trackEl = el; },
+      goTo: (e) => {
+        const i = Number(e.currentTarget.getAttribute('data-i'));
+        this.currentIndex = i;
+        if (this.trackEl) this.trackEl.scrollTo({ left: i * window.innerWidth, behavior: 'smooth' });
+      },
+      prevSlide: () => {
+        if (!this.trackEl) return;
+        const cur = this.currentIndex || 0;
+        const seg = this.segmentFor(cur);
+        const target = Math.max(seg[0], cur - 1);
+        this.currentIndex = target;
+        this.trackEl.scrollTo({ left: target * window.innerWidth, behavior: 'smooth' });
+      },
+      nextSlide: () => {
+        if (!this.trackEl) return;
+        const cur = this.currentIndex || 0;
+        const seg = this.segmentFor(cur);
+        const target = Math.min(seg[1], cur + 1);
+        this.currentIndex = target;
+        this.trackEl.scrollTo({ left: target * window.innerWidth, behavior: 'smooth' });
+      },
+      showIntro: this.state.showIntro,
+      introOpacity: this.state.introFading ? 0 : 1,
+      siteOpacity: this.state.showIntro ? 0 : 1,
+      showNav: () => this.showNav(),
+      scheduleHideNav: () => this.scheduleHideNav(),
+      navOpacity: this.state.navVisible ? 1 : 0,
+      navTransform: this.state.navVisible ? 'translateY(0)' : 'translateY(-100%)',
+      navPointerEvents: this.state.navVisible ? 'auto' : 'none',
+      endIntro: () => {
+        if (this.state.introFading) return;
+        this.setState({ introFading: true });
+        setTimeout(() => this.setState({ showIntro: false }), 600);
+      }
+    };
+  }
+}
+
+</script>
+</body>
+</html>
